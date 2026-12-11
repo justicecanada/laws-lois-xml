@@ -14,12 +14,12 @@
 <Statute statuteid="335581f">
 <Title>Abrogation de la Loi sur les titres de biens-fonds, Loi d’</Title>
 <ChapterNumber>1993, ch. 41</ChapterNumber>
-<FlicsAlpha>1993, ch. 41</FlicsAlpha>
+<FlicsAlpha>L-5.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="431110f">
 <Title>Abrogation des lois, Loi sur l’</Title>
 <ChapterNumber>2008, ch. 20</ChapterNumber>
-<FlicsAlpha>2008, ch. 20</FlicsAlpha>
+<FlicsAlpha>S-21.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="167f">
 <Title>Accès à l’information, Loi sur l’</Title>
@@ -29,17 +29,17 @@
 <Statute statuteid="423809f">
 <Title>Accès aux documents du Comité spécial sur les Règlements de la défense du Canada, Loi sur l’</Title>
 <ChapterNumber>1984, ch. 36</ChapterNumber>
-<FlicsAlpha>1984, ch. 36</FlicsAlpha>
+<FlicsAlpha>S-14.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1139795f">
 <Title>Accessibilité, Loi canadienne sur l’</Title>
 <ChapterNumber>2019, ch. 10</ChapterNumber>
-<FlicsAlpha>2019, ch. 10</FlicsAlpha>
+<FlicsAlpha>A-0.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="174255f">
 <Title>Accise, Loi de 2001 sur l’</Title>
 <ChapterNumber>2002, ch. 22</ChapterNumber>
-<FlicsAlpha>2002, ch. 22</FlicsAlpha>
+<FlicsAlpha>E-14.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="178392f">
 <Title>Accise, Loi sur l’</Title>
@@ -51,35 +51,35 @@
 <ChapterNumber>L.C. 1987, ch. 3</ChapterNumber>
 <FlicsAlpha>L.C. 1987, ch. 3</FlicsAlpha>
 </Statute>
-<Statute statuteid="">
-<Title>Accord Canada — États Unis — Mexique, Loi de mise en œuvre de l’</Title>
-<ChapterNumber>2020, chapitre 1</ChapterNumber>
-<FlicsAlpha>L.C. 2020, chapitre 1</FlicsAlpha>
-</Statute>
-<Statute statuteid="57059f">
-<Title>Accord Canada — Etats-Unis pour un meilleur échange de renseignements fiscaux, Loi de mise en oeuvre de l’</Title>
-<ChapterNumber>2014, ch. 20, art. 99</ChapterNumber>
-<FlicsAlpha>2014, ch. 20, art. 99</FlicsAlpha>
-</Statute>
 <Statute statuteid="156069f">
 <Title>Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>1988, ch. 28</ChapterNumber>
-<FlicsAlpha>1988, ch. 28</FlicsAlpha>
+<FlicsAlpha>C-7.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="59204f">
 <Title>Accord Canada — Yukon sur le pétrole et le gaz, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>1998, ch. 5</ChapterNumber>
-<FlicsAlpha>1998, ch. 5</FlicsAlpha>
+<FlicsAlpha>C-11.1</FlicsAlpha>
+</Statute>
+<Statute statuteid="">
+<Title>Accord Canada-États Unis-Mexique, Loi de mise en œuvre de l’</Title>
+<ChapterNumber>2020, chapitre 1</ChapterNumber>
+<FlicsAlpha>L.C. 2020, chapitre 1</FlicsAlpha>
+</Statute>
+<Statute statuteid="57059f">
+<Title>Accord Canada-États-Unis pour un meilleur échange de renseignements fiscaux, Loi de mise en oeuvre de l’</Title>
+<ChapterNumber>2014, ch. 20, art. 99</ChapterNumber>
+<FlicsAlpha>C-10.58</FlicsAlpha>
 </Statute>
 <Statute statuteid="383498f">
 <Title>Accord concernant la bande indienne de Pictou Landing, Loi sur l’</Title>
 <ChapterNumber>1995, ch. 4</ChapterNumber>
-<FlicsAlpha>1995, ch. 4</FlicsAlpha>
+<FlicsAlpha>P-13.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="5067f">
 <Title>Accord concernant la Banque asiatique d’investissement dans les infrastructures, Loi sur l’</Title>
 <ChapterNumber>2017, ch. 33, art. 176</ChapterNumber>
-<FlicsAlpha>2017, ch. 33, art. 176</FlicsAlpha>
+<FlicsAlpha>A-12.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Accord concernant la gouvernance de la nation crie d’Eeyou Istchee, Loi sur l’</Title>
@@ -89,77 +89,77 @@
 <Statute statuteid="324672f">
 <Title>Accord de 1986 concernant les terres indiennes, Loi sur l’</Title>
 <ChapterNumber>1988, ch. 39</ChapterNumber>
-<FlicsAlpha>1988, ch. 39</FlicsAlpha>
+<FlicsAlpha>I-6.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="1277040f">
-<Title>Accord de continuité commerciale Canada — Royaume-Uni, Loi de la mise en oeuvre de l’</Title>
+<Title>Accord de continuité commerciale Canada-Royaume-Uni, Loi de la mise en oeuvre de l’</Title>
 <ChapterNumber>2021, ch. 1</ChapterNumber>
-<FlicsAlpha>2021, ch. 1</FlicsAlpha>
+<FlicsAlpha>C-10.56</FlicsAlpha>
 </Statute>
 <Statute statuteid="329960f">
 <Title>Accord de Kelowna, Loi de mise en œuvre de l’</Title>
 <ChapterNumber>2008, ch. 23</ChapterNumber>
-<FlicsAlpha>2008, ch. 23</FlicsAlpha>
+<FlicsAlpha>K-0.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="81004f">
 <Title>Accord de libre-échange Canada — AELÉ, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>2009, ch. 6</ChapterNumber>
-<FlicsAlpha>2009, ch. 6</FlicsAlpha>
+<FlicsAlpha>C-3.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="48275f">
 <Title>Accord de libre-échange Canada — Costa Rica, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>2001, ch. 28</ChapterNumber>
-<FlicsAlpha>2001, ch. 28</FlicsAlpha>
+<FlicsAlpha>C-1.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="57592f">
 <Title>Accord de libre-échange Canada — États-Unis, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>1988, ch. 65</ChapterNumber>
-<FlicsAlpha>1988, ch. 65</FlicsAlpha>
-</Statute>
-<Statute statuteid="1437023f">
-<Title>Accord de libre-échange Canada — Ukraine de 2023, Loi de mise en œuvre de l’</Title>
-<ChapterNumber>2024, ch. 3</ChapterNumber>
-<FlicsAlpha>2024, ch. 3</FlicsAlpha>
+<FlicsAlpha>C-10.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="42485f">
 <Title>Accord de libre-échange Canada Chili, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>1997, ch. 14</ChapterNumber>
-<FlicsAlpha>1997, ch. 14</FlicsAlpha>
+<FlicsAlpha>C-1.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="143648f">
 <Title>Accord de libre-échange Canada Israël, Loi portant mise en oeuvre de l’</Title>
 <ChapterNumber>1996, ch. 33</ChapterNumber>
-<FlicsAlpha>1996, ch. 33</FlicsAlpha>
+<FlicsAlpha>C-6.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="42749f">
 <Title>Accord de libre-échange Canada-Colombie, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>2010, ch. 4</ChapterNumber>
-<FlicsAlpha>2010, ch. 4</FlicsAlpha>
+<FlicsAlpha>C-1.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="161916f">
 <Title>Accord de libre-échange Canada-Pérou, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>2009, ch. 16</ChapterNumber>
-<FlicsAlpha>2009, ch. 16</FlicsAlpha>
+<FlicsAlpha>C-8.4</FlicsAlpha>
+</Statute>
+<Statute statuteid="1437023f">
+<Title>Accord de libre-échange Canada-Ukraine de 2023, Loi de mise en œuvre de l’</Title>
+<ChapterNumber>2024, ch. 3</ChapterNumber>
+<FlicsAlpha>C-10.541</FlicsAlpha>
 </Statute>
 <Statute statuteid="67941f">
 <Title>Accord de libre-échange canadien, Loi sur la mise en œuvre de l’</Title>
 <ChapterNumber>2017, ch. 33, art. 219</ChapterNumber>
-<FlicsAlpha>2017, ch. 33, art. 219</FlicsAlpha>
+<FlicsAlpha>C-17.15</FlicsAlpha>
 </Statute>
 <Statute statuteid="356877f">
 <Title>Accord de libre-échange nord-américain, Loi portant mise en oeuvre de l’</Title>
 <ChapterNumber>1993, ch. 44</ChapterNumber>
-<FlicsAlpha>1993, ch. 44</FlicsAlpha>
+<FlicsAlpha>N-23.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1562744f">
 <Title>Accord de partenariat économique global entre le Canada et l’Indonésie, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>2026, ch. 8</ChapterNumber>
-<FlicsAlpha>2026, ch. 8</FlicsAlpha>
+<FlicsAlpha>C-6.16</FlicsAlpha>
 </Statute>
 <Statute statuteid="88393f">
 <Title>Accord de partenariat transpacifique global et progressiste, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>2018, ch. 23</ChapterNumber>
-<FlicsAlpha>2018, ch. 23</FlicsAlpha>
+<FlicsAlpha>C-36.45</FlicsAlpha>
 </Statute>
 <Statute statuteid="448773f">
 <Title>Accord définitif concernant la Première Nation de Tsawwassen, Loi sur l’</Title>
@@ -174,32 +174,32 @@
 <Statute statuteid="339984f">
 <Title>Accord définitif concernant les premières nations maanulthes, Loi sur l’</Title>
 <ChapterNumber>2009, ch. 18</ChapterNumber>
-<FlicsAlpha>2009, ch. 18</FlicsAlpha>
+<FlicsAlpha>M-0.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="438242f">
 <Title>Accord définitif concernant les Tlaamins, Loi sur l’</Title>
 <ChapterNumber>2014, ch. 11</ChapterNumber>
-<FlicsAlpha>2014, ch. 11</FlicsAlpha>
+<FlicsAlpha>T-11.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="356419f">
 <Title>Accord définitif nisga’a, Loi sur l’</Title>
 <ChapterNumber>2000, ch. 7</ChapterNumber>
-<FlicsAlpha>2000, ch. 7</FlicsAlpha>
+<FlicsAlpha>N-23.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="167107f">
 <Title>Accord définitif sur l’autonomie gouvernementale de Deline, Loi sur l’</Title>
 <ChapterNumber>2015, ch. 24</ChapterNumber>
-<FlicsAlpha>2015, ch. 24</FlicsAlpha>
+<FlicsAlpha>D-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="94003f">
 <Title>Accord économique et commercial global entre le Canada et l’Union européenne, Loi de mise en œuvre de l’</Title>
 <ChapterNumber>2017, ch. 6</ChapterNumber>
-<FlicsAlpha>2017, ch. 6</FlicsAlpha>
+<FlicsAlpha>C-4.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="3367f">
 <Title>Accord en matière d’éducation conclu avec la Nation des Anishinabes, Loi sur l’</Title>
 <ChapterNumber>2017, ch. 32</ChapterNumber>
-<FlicsAlpha>2017, ch. 32</FlicsAlpha>
+<FlicsAlpha>A-11.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1354929f">
 <Title>Accord en matière de gouvernance conclu avec la Nation des Anishinabes, Loi sur l’</Title>
@@ -209,12 +209,12 @@
 <Statute statuteid="173607f">
 <Title>Accord portant création de la Banque européenne pour la reconstruction et le développement, Loi sur l’</Title>
 <ChapterNumber>1991, ch. 12</ChapterNumber>
-<FlicsAlpha>1991, ch. 12</FlicsAlpha>
+<FlicsAlpha>E-13.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="454235f">
 <Title>Accord sur l’Organisation mondiale du commerce, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>1994, ch. 47</ChapterNumber>
-<FlicsAlpha>1994, ch. 47</FlicsAlpha>
+<FlicsAlpha>W-11.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1354548f">
 <Title>Accord sur la station lunaire civile Gateway, Loi de mise en oeuvre de l’</Title>
@@ -224,17 +224,17 @@
 <Statute statuteid="83097f">
 <Title>Accord sur la Station spatiale internationale civile, Loi de mise en oeuvre de l’</Title>
 <ChapterNumber>1999, ch. 35</ChapterNumber>
-<FlicsAlpha>1999, ch. 35</FlicsAlpha>
+<FlicsAlpha>C-31.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="172390f">
 <Title>Accord sur les revendications territoriales concernant la région marine d’Eeyou, Loi sur l’</Title>
 <ChapterNumber>2011, ch. 20</ChapterNumber>
-<FlicsAlpha>2011, ch. 20</FlicsAlpha>
+<FlicsAlpha>E-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="335444f">
 <Title>Accord sur les revendications territoriales des Inuit du Labrador</Title>
 <ChapterNumber>2005, ch. 27</ChapterNumber>
-<FlicsAlpha>2005, ch. 27</FlicsAlpha>
+<FlicsAlpha>L-4.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="360724f">
 <Title>Accord sur les revendications territoriales des Inuits du Nunavik, Loi concernant l’</Title>
@@ -244,7 +244,7 @@
 <Statute statuteid="361510f">
 <Title>Accord sur les revendications territoriales du Nunavut, Loi concernant l’</Title>
 <ChapterNumber>1993, ch. 29</ChapterNumber>
-<FlicsAlpha>1993, ch. 29</FlicsAlpha>
+<FlicsAlpha>N-28.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Accord-cadre relatif à la gestion des terres de premières nations</Title>
@@ -274,12 +274,12 @@
 <Statute statuteid="383198f">
 <Title>Activité physique et le sport, Loi sur l’</Title>
 <ChapterNumber>2003, ch. 2</ChapterNumber>
-<FlicsAlpha>2003, ch. 2</FlicsAlpha>
+<FlicsAlpha>P-13.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="1298210f">
 <Title>Activités associées aux paiements de détail, Loi sur les</Title>
 <ChapterNumber>2021, ch. 23, art. 177</ChapterNumber>
-<FlicsAlpha>2021, ch. 23, art. 177</FlicsAlpha>
+<FlicsAlpha>R-7.36</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Actualisation du droit de la propriété intellectuelle, Loi d’</Title>
@@ -289,7 +289,7 @@
 <Statute statuteid="339716f">
 <Title>Additifs à base de manganèse, Loi sur les</Title>
 <ChapterNumber>1997, ch. 11</ChapterNumber>
-<FlicsAlpha>1997, ch. 11</FlicsAlpha>
+<FlicsAlpha>M-0.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Adéquation de la peine et du crime, Loi sur l’ ,voir Code criminel</Title>
@@ -299,7 +299,7 @@
 <Statute statuteid="59314f">
 <Title>Administration canadienne de la sûreté du transport aérien, Loi sur l’</Title>
 <ChapterNumber>2002, ch. 9, art. 2</ChapterNumber>
-<FlicsAlpha>2002, ch. 9, art. 2</FlicsAlpha>
+<FlicsAlpha>C-11.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="213744f">
 <Title>Administration de l’énergie, Loi sur l’</Title>
@@ -309,7 +309,7 @@
 <Statute statuteid="434590f">
 <Title>Administration des biens saisis, Loi sur l’</Title>
 <ChapterNumber>1993, ch. 37</ChapterNumber>
-<FlicsAlpha>1993, ch. 37</FlicsAlpha>
+<FlicsAlpha>S-8.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Administration du pont Fort-Falls, Loi sur l’(voir Ponts)</Title>
@@ -329,7 +329,7 @@
 <Statute statuteid="416816f">
 <Title>Aéronautique, Règlements établis en application de l’article 4 de la Loi sur l’</Title>
 <ChapterNumber>1969-70, ch. 45</ChapterNumber>
-<FlicsAlpha>1969-70, ch. 45</FlicsAlpha>
+<FlicsAlpha>R-5.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Affectation de crédits, voir Crédits...</Title>
@@ -339,12 +339,12 @@
 <Statute statuteid="66372f">
 <Title>Agence canadienne d’inspection des aliments, Loi sur l’</Title>
 <ChapterNumber>1997, ch. 6</ChapterNumber>
-<FlicsAlpha>1997, ch. 6</FlicsAlpha>
+<FlicsAlpha>C-16.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1458840f">
 <Title>Agence canadienne de l’eau, Loi sur l’</Title>
 <ChapterNumber>2024, ch. 15, art. 209</ChapterNumber>
-<FlicsAlpha>2024, ch. 15, art. 209</FlicsAlpha>
+<FlicsAlpha>C-11.001</FlicsAlpha>
 </Statute>
 <Statute statuteid="81122f">
 <Title>Agence canadienne pour l’incitation à la réduction des émissions, Loi sur l’</Title>
@@ -354,17 +354,17 @@
 <Statute statuteid="172078f">
 <Title>Agence de développement économique du Canada pour les régions du Québec, Loi sur l’</Title>
 <ChapterNumber>2005, ch. 26</ChapterNumber>
-<FlicsAlpha>2005, ch. 26</FlicsAlpha>
+<FlicsAlpha>E-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="216803f">
 <Title>Agence de la consommation en matière financière du Canada, Loi sur l’</Title>
 <ChapterNumber>2001, ch. 9</ChapterNumber>
-<FlicsAlpha>2001, ch. 9</FlicsAlpha>
+<FlicsAlpha>F-11.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="391576f">
 <Title>Agence de la santé publique du Canada, Loi sur l’</Title>
 <ChapterNumber>2006, ch. 5</ChapterNumber>
-<FlicsAlpha>2006, ch. 5</FlicsAlpha>
+<FlicsAlpha>P-29.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="6274f">
 <Title>Agence de promotion économique du Canada atlantique, Loi sur l’</Title>
@@ -379,27 +379,27 @@
 <Statute statuteid="41822f">
 <Title>Agence des services frontaliers du Canada, Loi sur l’</Title>
 <ChapterNumber>2005, ch. 38</ChapterNumber>
-<FlicsAlpha>2005, ch. 38</FlicsAlpha>
+<FlicsAlpha>C-1.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="48498f">
 <Title>Agence du revenu du Canada, Loi sur l’</Title>
 <ChapterNumber>1999, ch. 17</ChapterNumber>
-<FlicsAlpha>1999, ch. 17</FlicsAlpha>
+<FlicsAlpha>C-10.11</FlicsAlpha>
 </Statute>
 <Statute statuteid="379486f">
 <Title>Agence Parcs Canada, Loi sur l’</Title>
 <ChapterNumber>1998, ch. 31</ChapterNumber>
-<FlicsAlpha>1998, ch. 31</FlicsAlpha>
+<FlicsAlpha>P-0.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="73274f">
 <Title>Agence spatiale canadienne, Loi sur l’</Title>
 <ChapterNumber>1990, ch. 13</ChapterNumber>
-<FlicsAlpha>1990, ch. 13</FlicsAlpha>
+<FlicsAlpha>C-23.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="248798f">
 <Title>Agents pathogènes humains et les toxines, Loi sur les</Title>
 <ChapterNumber>2009, ch. 24</ChapterNumber>
-<FlicsAlpha>2009, ch. 24</FlicsAlpha>
+<FlicsAlpha>H-5.67</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Agents publics étrangers, Loi sur la corruption d’, voir Corruption d’agents publics étrangers, Loi sur la</Title>
@@ -424,7 +424,7 @@
 <Statute statuteid="265313f">
 <Title>Aide au développement international (institutions financières), Loi concernant un décret pris au titre de la Loi d’</Title>
 <ChapterNumber>1997, ch. 19</ChapterNumber>
-<FlicsAlpha>1997, ch. 19</FlicsAlpha>
+<FlicsAlpha>I-18.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="265330f">
 <Title>Aide au développement international (institutions financières), Loi d’</Title>
@@ -449,12 +449,12 @@
 <Statute statuteid="231692f">
 <Title>Aide financière à l’égard d’équipements diagnostiques et médicaux, Loi concernant l’octroi d’une</Title>
 <ChapterNumber>2005, ch. 11, art. 7</ChapterNumber>
-<FlicsAlpha>2005, ch. 11, art. 7</FlicsAlpha>
+<FlicsAlpha>F-32.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="60362f">
 <Title>Aide financière à la Banque Commerciale du Canada, Loi sur l’</Title>
 <ChapterNumber>1985, ch. 9</ChapterNumber>
-<FlicsAlpha>1985, ch. 9</FlicsAlpha>
+<FlicsAlpha>C-13.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="357032f">
 <Title>Aide financière à Terre-Neuve-et-Labrador, Loi relative au supplément d’</Title>
@@ -464,17 +464,17 @@
 <Statute statuteid="431213f">
 <Title>Aide financière aux étudiants, Loi fédérale sur l’</Title>
 <ChapterNumber>1994, ch. 28</ChapterNumber>
-<FlicsAlpha>1994, ch. 28</FlicsAlpha>
+<FlicsAlpha>S-22.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="265440f">
 <Title>Aide financière internationale, Loi sur l’</Title>
 <ChapterNumber>2018, ch. 27, art. 659</ChapterNumber>
-<FlicsAlpha>2018, ch. 27, art. 659</FlicsAlpha>
+<FlicsAlpha>I-19.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="77958f">
 <Title>Aînés du Canada, Loi célébrant les</Title>
 <ChapterNumber>2010, ch. 13</ChapterNumber>
-<FlicsAlpha>2010, ch. 13</FlicsAlpha>
+<FlicsAlpha>C-27.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Air Canada, Loi sur, voir Participation publique...</Title>
@@ -484,12 +484,12 @@
 <Statute statuteid="148361f">
 <Title>Aires marines nationales de conservation du Canada, Loi sur les</Title>
 <ChapterNumber>2002, ch. 18</ChapterNumber>
-<FlicsAlpha>2002, ch. 18</FlicsAlpha>
+<FlicsAlpha>C-7.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1f">
 <Title>Ajout de terres aux réserves et la création de réserves, Loi sur l’</Title>
 <ChapterNumber>2018, ch. 27, art. 675</ChapterNumber>
-<FlicsAlpha>2018, ch. 27, art. 675</FlicsAlpha>
+<FlicsAlpha>A-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Alberta, Acte de l’ (1905, ch. 3) (voir aussi L.R (1985), Appendice II, no 20)</Title>
@@ -509,12 +509,12 @@
 <Statute statuteid="357138f">
 <Title>Aliénation de biens de la Commission d’énergie du Nord canadien situés au Yukon, Loi autorisant l’</Title>
 <ChapterNumber>1987, ch. 9</ChapterNumber>
-<FlicsAlpha>1987, ch. 9</FlicsAlpha>
+<FlicsAlpha>N-24.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="143272f">
 <Title>Aliénation de Canadair Limitée, Loi autorisant l’</Title>
 <ChapterNumber>1986, ch. 57</ChapterNumber>
-<FlicsAlpha>1986, ch. 57</FlicsAlpha>
+<FlicsAlpha>C-6.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Aliénation de La Société des transports du nord Limitée, voir Société des transports du nord...</Title>
@@ -529,7 +529,7 @@
 <Statute statuteid="356735f">
 <Title>Aliénation de Nordion et de Theratronics, Loi autorisant l’</Title>
 <ChapterNumber>1990, ch. 4</ChapterNumber>
-<FlicsAlpha>1990, ch. 4</FlicsAlpha>
+<FlicsAlpha>N-23.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Aliénation de Téléglobe Canada, voir Réorganisation et aliénation de Téléglobe Canada...</Title>
@@ -549,7 +549,7 @@
 <Statute statuteid="437097f">
 <Title>Allégements fiscaux garantis, Loi sur les</Title>
 <ChapterNumber>2007, ch. 29, art. 60</ChapterNumber>
-<FlicsAlpha>2007, ch. 29, art. 60</FlicsAlpha>
+<FlicsAlpha>T-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="455753f">
 <Title>Allocations aux anciens combattants, Loi sur les</Title>
@@ -579,7 +579,7 @@
 <Statute statuteid="361589f">
 <Title>Aménagement du territoire et l’évaluation des projets au Nunavut, Loi sur l’</Title>
 <ChapterNumber>2013, ch. 14, art. 2</ChapterNumber>
-<FlicsAlpha>2013, ch. 14, art. 2</FlicsAlpha>
+<FlicsAlpha>N-28.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Aménagement rural et développement agricole (ARDA), Loi sur l’</Title>
@@ -589,12 +589,12 @@
 <Statute statuteid="3485f">
 <Title>Annulation du mariage (Ontario), Loi sur l’</Title>
 <ChapterNumber>S.R.C. 1970, ch. A-14</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. A-14</FlicsAlpha>
+<FlicsAlpha>A-11.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="1436859f">
 <Title>Apprentissage et la garde des jeunes enfants au Canada, Loi sur l’</Title>
 <ChapterNumber>2024, ch. 2</ChapterNumber>
-<FlicsAlpha>2024, ch. 2</FlicsAlpha>
+<FlicsAlpha>C-3.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="214798f">
 <Title>Approvisionnements d’énergie, Loi d’urgence sur les</Title>
@@ -604,17 +604,17 @@
 <Statute statuteid="85411f">
 <Title>Arbitrage commercial, Loi sur l’</Title>
 <ChapterNumber>L.R. (1985), ch. 17 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 17 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>C-34.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="217422f">
 <Title>Armes à feu, Loi sur les</Title>
 <ChapterNumber>1995, ch. 39</ChapterNumber>
-<FlicsAlpha>1995, ch. 39</FlicsAlpha>
+<FlicsAlpha>F-11.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="390335f">
 <Title>Armes à sous-munitions, Loi interdisant les</Title>
 <ChapterNumber>2014, ch. 27</ChapterNumber>
-<FlicsAlpha>2014, ch. 27</FlicsAlpha>
+<FlicsAlpha>P-24.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="336353f">
 <Title>Arpentage des terres du Canada, Loi sur l’</Title>
@@ -624,7 +624,7 @@
 <Statute statuteid="335655f">
 <Title>Arpenteurs des terres du Canada, Loi sur les</Title>
 <ChapterNumber>1998, ch. 14</ChapterNumber>
-<FlicsAlpha>1998, ch. 14</FlicsAlpha>
+<FlicsAlpha>L-5.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="90448f">
 <Title>Arrangements avec les créanciers des compagnies, Loi sur les</Title>
@@ -644,7 +644,7 @@
 <Statute statuteid="233981f">
 <Title>Arrangements fiscaux entre le gouvernement fédéral et les provinces, Loi de 1972 sur les</Title>
 <ChapterNumber>1972, ch. 8</ChapterNumber>
-<FlicsAlpha>1972, ch. 8</FlicsAlpha>
+<FlicsAlpha>F-8.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="234754f">
 <Title>Arrangements fiscaux entre le gouvernement fédéral et les provinces, Loi sur les</Title>
@@ -664,27 +664,27 @@
 <Statute statuteid="450905f">
 <Title>Assistance-chômage, Loi sur l’</Title>
 <ChapterNumber>S.R.C. 1970, ch. U-1</ChapterNumber>
-<FlicsAlpha>U-1</FlicsAlpha>
+<FlicsAlpha>U-0.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="59660f">
 <Title>Association canadienne des ex-parlementaires, Loi sur l’</Title>
 <ChapterNumber>1996, ch. 13</ChapterNumber>
-<FlicsAlpha>1996, ch. 13</FlicsAlpha>
+<FlicsAlpha>C-11.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Association canadienne des paiements, Loi sur l’</Title>
 <ChapterNumber>Association canadienne des paiements, Loi sur l’</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. C-21</FlicsAlpha>
+<FlicsAlpha>C-21</FlicsAlpha>
 </Statute>
 <Statute statuteid="94275f">
 <Title>Associations coopératives de crédit, Loi sur les</Title>
 <ChapterNumber>1991, ch. 48</ChapterNumber>
-<FlicsAlpha>1991, ch. 48</FlicsAlpha>
+<FlicsAlpha>C-41.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="451577f">
 <Title>Assurance des anciens combattants, Loi sur l’</Title>
 <ChapterNumber>S.R.C. 1970, ch. V-3</ChapterNumber>
-<FlicsAlpha>V-3</FlicsAlpha>
+<FlicsAlpha>V-1.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Assurance des crédits à l’exportation, Loi sur l’</Title>
@@ -694,12 +694,12 @@
 <Statute statuteid="417565f">
 <Title>Assurance des soldats de retour, Loi de l’</Title>
 <ChapterNumber>1920, ch. 54</ChapterNumber>
-<FlicsAlpha>1920, ch. 54</FlicsAlpha>
+<FlicsAlpha>R-7.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="83559f">
 <Title>Assurance du service civil, Loi sur l’</Title>
 <ChapterNumber>S.R.C. 1952, ch. 49</ChapterNumber>
-<FlicsAlpha>S.R.C. 1952, ch. 49</FlicsAlpha>
+<FlicsAlpha>C-31.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Assurance maritime et aérienne, voir Risques de guerre en matière d’assurance maritime et aérienne, Loi sur les</Title>
@@ -709,17 +709,17 @@
 <Statute statuteid="340230f">
 <Title>Assurance maritime, Loi sur l’</Title>
 <ChapterNumber>1993, ch. 22</ChapterNumber>
-<FlicsAlpha>1993, ch. 22</FlicsAlpha>
+<FlicsAlpha>M-0.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="1478869f">
 <Title>Assurance médicaments, Loi sur l’</Title>
 <ChapterNumber>2024, ch. 24</ChapterNumber>
-<FlicsAlpha>2024, ch. 24</FlicsAlpha>
+<FlicsAlpha>P-13.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="210224f">
 <Title>Assurance-emploi, Loi sur l’</Title>
 <ChapterNumber>1996, ch. 23</ChapterNumber>
-<FlicsAlpha>1996, ch. 23</FlicsAlpha>
+<FlicsAlpha>E-5.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Augmentation du rendement des rentes sur l’État, voir Rentes sur l’État, Loi sur l’</Title>
@@ -734,12 +734,12 @@
 <Statute statuteid="456614f">
 <Title>Autonomie gouvernementale de la première nation de Westbank, Loi sur l’</Title>
 <ChapterNumber>2004, ch. 17</ChapterNumber>
-<FlicsAlpha>2004, ch. 17</FlicsAlpha>
+<FlicsAlpha>W-6.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="462954f">
 <Title>Autonomie gouvernementale des premières nations du Yukon, Loi sur l’</Title>
 <ChapterNumber>1994, ch. 35</ChapterNumber>
-<FlicsAlpha>1994, ch. 35</FlicsAlpha>
+<FlicsAlpha>Y-2.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Autorisant le ministre des Finances à faire certains versements, Loi (voir Versements, Loi autorisant le ministre des Finances à faire certains)</Title>
@@ -749,7 +749,7 @@
 <Statute statuteid="451436f">
 <Title>Avantages destinés aux anciens combattants, Loi sur les</Title>
 <ChapterNumber>S.R.C. 1970, ch. V-2</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. V-2</FlicsAlpha>
+<FlicsAlpha>V-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Avantages liés à la guerre pour les anciens combattants de la marine marchande et les civils, Loi sur les voir Prestations de guerre pour les civils, Loi sur les</Title>
@@ -761,22 +761,22 @@
 <Statute statuteid="39255f">
 <Title>Banque de développement du Canada, Loi sur la</Title>
 <ChapterNumber>1995, ch. 28</ChapterNumber>
-<FlicsAlpha>1995, ch. 28</FlicsAlpha>
+<FlicsAlpha>B-9.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="247981f">
 <Title>Banque de données concernant les délinquants sexuels à risque élevé (infractions sexuelles visant les enfants), Loi sur la</Title>
 <ChapterNumber>2015, ch. 23, art. 29</ChapterNumber>
-<FlicsAlpha>2015, ch. 23, art. 29</FlicsAlpha>
+<FlicsAlpha>H-3.76</FlicsAlpha>
 </Statute>
 <Statute statuteid="143062f">
 <Title>Banque de l’infrastructure du Canada, Loi sur la</Title>
 <ChapterNumber>2017, ch. 20, art. 403</ChapterNumber>
-<FlicsAlpha>2017, ch. 20, art. 403</FlicsAlpha>
+<FlicsAlpha>C-6.18</FlicsAlpha>
 </Statute>
 <Statute statuteid="23048f">
 <Title>Banque de la Colombie-Britannique, Loi sur la poursuite des activités de la</Title>
 <ChapterNumber>1986, ch. 47</ChapterNumber>
-<FlicsAlpha>1986, ch. 47</FlicsAlpha>
+<FlicsAlpha>B-1.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="23151f">
 <Title>Banque du Canada, Loi sur la</Title>
@@ -791,7 +791,7 @@
 <Statute statuteid="9776f">
 <Title>Banques, Loi sur les</Title>
 <ChapterNumber>1991, ch. 46</ChapterNumber>
-<FlicsAlpha>1991, ch. 46</FlicsAlpha>
+<FlicsAlpha>B-1.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="451411f">
 <Title>Bateaux sauveteurs des États-Unis, Loi sur les</Title>
@@ -801,7 +801,7 @@
 <Statute statuteid="1521573f">
 <Title>Bâtir le Canada, Loi visant à</Title>
 <ChapterNumber>2025, ch. 2, art. 4</ChapterNumber>
-<FlicsAlpha>2025, ch. 2, art. 4</FlicsAlpha>
+<FlicsAlpha>B-9.89</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Beauharnois Light, Heat and Power Company</Title>
@@ -816,17 +816,17 @@
 <Statute statuteid="23625f">
 <Title>Bell Canada, Loi sur</Title>
 <ChapterNumber>1987, ch. 19</ChapterNumber>
-<FlicsAlpha>1987, ch. 19</FlicsAlpha>
+<FlicsAlpha>B-3.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="336749f">
 <Title>Bibliothèque et les Archives du Canada, Loi sur la</Title>
 <ChapterNumber>2004, ch. 11</ChapterNumber>
-<FlicsAlpha>2004, ch. 11</FlicsAlpha>
+<FlicsAlpha>L-7.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="66580f">
 <Title>Bien-être des vétérans, Loi sur le</Title>
 <ChapterNumber>2005, ch. 21</ChapterNumber>
-<FlicsAlpha>2005, ch. 21</FlicsAlpha>
+<FlicsAlpha>C-16.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="433352f">
 <Title>Biens de surplus de la Couronne, Loi sur les</Title>
@@ -841,7 +841,7 @@
 <Statute statuteid="231523f">
 <Title>Blocage des biens de dirigeants étrangers corrompus, Loi sur le</Title>
 <ChapterNumber>2011, ch. 10</ChapterNumber>
-<FlicsAlpha>2011, ch. 10</FlicsAlpha>
+<FlicsAlpha>F-31.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Bois d’oeuvre, Loi de 2006 sur les droits d’exportation de produits de voir Droits d’exportation de produits de bois d’oeuvre, Loi de 2006 sur les</Title>
@@ -856,7 +856,7 @@
 <Statute statuteid="421240f">
 <Title>Bonification d’intérêts au profit des petites entreprises, Loi sur la</Title>
 <ChapterNumber>1980-81-82-83, ch. 147</ChapterNumber>
-<FlicsAlpha>1980-81-82-83, ch. 147</FlicsAlpha>
+<FlicsAlpha>S-10.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Boucherville, Îles (voir Ponts)</Title>
@@ -866,7 +866,7 @@
 <Statute statuteid="77986f">
 <Title>Bourse de recherches de la flamme du centenaire, Loi sur la</Title>
 <ChapterNumber>1991, ch. 17</ChapterNumber>
-<FlicsAlpha>1991, ch. 17</FlicsAlpha>
+<FlicsAlpha>C-27.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="402443f">
 <Title>Brevets, Loi sur les</Title>
@@ -876,7 +876,7 @@
 <Statute statuteid="68026f">
 <Title>Budgétisation sensible aux sexes, Loi canadienne sur la</Title>
 <ChapterNumber>2018, ch. 27, art. 314</ChapterNumber>
-<FlicsAlpha>2018, ch. 27, art. 314</FlicsAlpha>
+<FlicsAlpha>C-17.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Buffalo et Fort Erié (voir Ponts)</Title>
@@ -886,7 +886,7 @@
 <Statute statuteid="73605f">
 <Title>Bureau canadien d’enquête sur les accidents de transport et de la sécurité des transports, Loi sur le</Title>
 <ChapterNumber>1989, ch. 3</ChapterNumber>
-<FlicsAlpha>1989, ch. 3</FlicsAlpha>
+<FlicsAlpha>C-23.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="441177f">
 <Title>Bureau de la traduction, Loi sur le</Title>
@@ -896,12 +896,12 @@
 <Statute statuteid="73163f">
 <Title>Bureau de transition vers un régime canadien de réglementation des valeurs mobilières, Loi sur le</Title>
 <ChapterNumber>2009, ch. 2, art. 297</ChapterNumber>
-<FlicsAlpha>2009, ch. 2, art. 297</FlicsAlpha>
+<FlicsAlpha>C-23.05</FlicsAlpha>
 </Statute>
 <Statute statuteid="374407f">
 <Title>Bureau du surintendant des institutions financières, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 18 (3e suppl.), partie I</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 18 (3e suppl.), partie I</FlicsAlpha>
+<FlicsAlpha>O-2.7</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="C">
@@ -913,7 +913,7 @@
 <Statute statuteid="84209f">
 <Title>Cabotage, Loi sur le</Title>
 <ChapterNumber>1992, ch. 31</ChapterNumber>
-<FlicsAlpha>1992, ch. 31</FlicsAlpha>
+<FlicsAlpha>C-33.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Cadre du choix provincial en matière fiscale, Loi sur le, voir Taxe d’accise, Loi sur la</Title>
@@ -923,22 +923,22 @@
 <Statute statuteid="1382850f">
 <Title>Cadre fédéral relatif au trouble du spectre de l’autisme</Title>
 <ChapterNumber>2023, ch. 2</ChapterNumber>
-<FlicsAlpha>2023, ch. 2</FlicsAlpha>
+<FlicsAlpha>F-7.33</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Cadre fédéral visant à réduire la récidive</Title>
 <ChapterNumber>2021, ch. 18 </ChapterNumber>
-<FlicsAlpha>2021, ch. 18 </FlicsAlpha>
+<FlicsAlpha>R-4.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="1294807f">
 <Title>Cadre national sur le diabète, Loi relative au</Title>
 <ChapterNumber>2021, ch. 19</ChapterNumber>
-<FlicsAlpha>2021, ch. 19</FlicsAlpha>
+<FlicsAlpha>N-9.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="1400838f">
 <Title>Cadre national sur les cancers liés à la lutte contre les incendies, Loi relative au</Title>
 <ChapterNumber>2023, ch. 20</ChapterNumber>
-<FlicsAlpha>2023, ch. 20</FlicsAlpha>
+<FlicsAlpha>N-9.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Caisse de crédit (voir Associations coopératives de crédit, Loi sur les C-41)</Title>
@@ -1058,7 +1058,7 @@
 <Statute statuteid="75016f">
 <Title>Cannabis, Loi sur le</Title>
 <ChapterNumber>2018, ch. 16</ChapterNumber>
-<FlicsAlpha>2018, ch. 16</FlicsAlpha>
+<FlicsAlpha>C-24.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="365266f">
 <Title>Capitale nationale, Loi sur la</Title>
@@ -1073,7 +1073,7 @@
 <Statute statuteid="2705f">
 <Title>Carburants de remplacement, Loi sur les</Title>
 <ChapterNumber>1995, ch. 20</ChapterNumber>
-<FlicsAlpha>1995, ch. 20</FlicsAlpha>
+<FlicsAlpha>A-10.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="131733f">
 <Title>Casier judiciaire, Loi sur le</Title>
@@ -1088,12 +1088,12 @@
 <Statute statuteid="">
 <Title>Centre canadien de gestion, Loi sur le</Title>
 <ChapterNumber>Centre canadien de gestion, Loi sur le</ChapterNumber>
-<FlicsAlpha>1991, ch. 16</FlicsAlpha>
+<FlicsAlpha>C-10.13</FlicsAlpha>
 </Statute>
 <Statute statuteid="60210f">
 <Title>Centre canadien de lutte contre les toxicomanies, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 49 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 49 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>C-13.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="1156591f">
 <Title>Centre de la sécurité des télécommunications, Loi sur le</Title>
@@ -1133,7 +1133,7 @@
 <Statute statuteid="1399f">
 <Title>Cessions d’aéroports, Loi relative aux</Title>
 <ChapterNumber>1992, ch. 5</ChapterNumber>
-<FlicsAlpha>1992, ch. 5</FlicsAlpha>
+<FlicsAlpha>A-10.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="29827f">
 <Title>Chambres de commerce, Loi sur les</Title>
@@ -1143,22 +1143,22 @@
 <Statute statuteid="364953f">
 <Title>Champs de bataille nationaux de Québec, Loi des</Title>
 <ChapterNumber>1908, ch. 57</ChapterNumber>
-<FlicsAlpha>1908, ch. 57</FlicsAlpha>
+<FlicsAlpha>N-3.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="417920f">
 <Title>Changements de noms de circonscriptions, Loi de 2014 sur les</Title>
 <ChapterNumber>2014, ch. 19</ChapterNumber>
-<FlicsAlpha>2014, ch. 19</FlicsAlpha>
+<FlicsAlpha>R-8.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="415811f">
 <Title>Charlottetown comme le berceau de la Confédération, Loi reconnaissant</Title>
 <ChapterNumber>2017, ch. 30</ChapterNumber>
-<FlicsAlpha>2017, ch. 30</FlicsAlpha>
+<FlicsAlpha>R-4.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="74157f">
 <Title>Charte canadienne des droits des victimes, Loi sur la</Title>
 <ChapterNumber>2015, ch. 13, art. 2</ChapterNumber>
-<FlicsAlpha>2015, ch. 13, art. 2</FlicsAlpha>
+<FlicsAlpha>C-23.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Charte canadienne des droits et libertés, La</Title>
@@ -1233,7 +1233,7 @@
 <Statute statuteid="350411f">
 <Title>Cheval national du Canada, Loi sur le</Title>
 <ChapterNumber>2002, ch. 11</ChapterNumber>
-<FlicsAlpha>2002, ch. 11</FlicsAlpha>
+<FlicsAlpha>N-10.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Chutes d’eau de l’Alberta, de la Saskatchewan et du Manitoba</Title>
@@ -1243,7 +1243,7 @@
 <Statute statuteid="365211f">
 <Title>Cimetière national du Canada, Loi sur le</Title>
 <ChapterNumber>2009, ch. 5</ChapterNumber>
-<FlicsAlpha>2009, ch. 5</FlicsAlpha>
+<FlicsAlpha>N-4.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="373523f">
 <Title>Cinéma, Loi sur le</Title>
@@ -1273,7 +1273,7 @@
 <Statute statuteid="83807f">
 <Title>Clarification, Loi de voir Exigence de clarté formulée par la Cour suprême du Canada dans son avis sur le Renvoi sur la sécession du Québec, Loi donnant effet à l’</Title>
 <ChapterNumber>2000, ch. 26</ChapterNumber>
-<FlicsAlpha>2000, ch. 26</FlicsAlpha>
+<FlicsAlpha>C-31.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>CN (voir Commercialisation du CN, Loi sur la)</Title>
@@ -1333,22 +1333,22 @@
 <Statute statuteid="84522f">
 <Title>Collège des agents de brevets et des agents de marques de commerce, Loi sur le</Title>
 <ChapterNumber>2018, ch. 27, art. 247</ChapterNumber>
-<FlicsAlpha>2018, ch. 27, art. 247</FlicsAlpha>
+<FlicsAlpha>C-33.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="1145825f">
 <Title>Collège des consultants en immigration et en citoyenneté, Loi sur le</Title>
 <ChapterNumber>2019, ch. 29, art. 292</ChapterNumber>
-<FlicsAlpha>2019, ch. 29, art. 292</FlicsAlpha>
+<FlicsAlpha>C-33.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="354875f">
 <Title>Comité des parlementaires sur la sécurité nationale et le renseignement, Loi sur le</Title>
 <ChapterNumber>2017, ch. 15</ChapterNumber>
-<FlicsAlpha>2017, ch. 15</FlicsAlpha>
+<FlicsAlpha>N-16.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="426826f">
 <Title>Commerce des spiritueux, Loi sur le</Title>
 <ChapterNumber>2005, ch. 39</ChapterNumber>
-<FlicsAlpha>2005, ch. 39</FlicsAlpha>
+<FlicsAlpha>S-15.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="9487f">
 <Title>Commercialisation des produits agricoles, Loi sur la</Title>
@@ -1368,12 +1368,12 @@
 <Statute statuteid="78931f">
 <Title>Commercialisation des services de navigation aérienne civile, Loi sur la</Title>
 <ChapterNumber>1996, ch. 20</ChapterNumber>
-<FlicsAlpha>1996, ch. 20</FlicsAlpha>
+<FlicsAlpha>C-29.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="39672f">
 <Title>Commercialisation du CN, Loi sur la</Title>
 <ChapterNumber>1995, ch. 24</ChapterNumber>
-<FlicsAlpha>1995, ch. 24</FlicsAlpha>
+<FlicsAlpha>C-0.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="225096f">
 <Title>Commercialisation du poisson d’eau douce, Loi sur la</Title>
@@ -1388,7 +1388,7 @@
 <Statute statuteid="1156460f">
 <Title>Commissaire au renseignement, Loi sur le</Title>
 <ChapterNumber>2019, ch. 13, art. 50</ChapterNumber>
-<FlicsAlpha>2019, ch. 13, art. 50</FlicsAlpha>
+<FlicsAlpha>I-14.85</FlicsAlpha>
 </Statute>
 <Statute statuteid="66147f">
 <Title>Commission canadienne du lait, Loi sur la</Title>
@@ -1398,7 +1398,7 @@
 <Statute statuteid="73417f">
 <Title>Commission canadienne du tourisme</Title>
 <ChapterNumber>2000, ch. 28</ChapterNumber>
-<FlicsAlpha>2000, ch. 28</FlicsAlpha>
+<FlicsAlpha>C-23.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Commission d’examen des erreurs du système judiciaire (Loi de David et Joyce Milgaard), Loi sur la</Title>
@@ -1408,7 +1408,7 @@
 <Statute statuteid="1482447f">
 <Title>Commission d’examen et de traitement des plaintes du public, Loi sur la</Title>
 <ChapterNumber>2024, ch. 25</ChapterNumber>
-<FlicsAlpha>2024, ch. 25</FlicsAlpha>
+<FlicsAlpha>P-27.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Commission de l’emploi et de l’immigration, voir Ministère et sur la Commission de l’Emploi et de l’immigration, Loi sur le</Title>
@@ -1423,22 +1423,22 @@
 <Statute statuteid="397238f">
 <Title>Commission des relations de travail et de l’emploi dans le secteur public fédéral, Loi sur la</Title>
 <ChapterNumber>2013, ch. 40, art. 365</ChapterNumber>
-<FlicsAlpha>2013, ch. 40, art. 365</FlicsAlpha>
+<FlicsAlpha>P-33.35</FlicsAlpha>
 </Statute>
 <Statute statuteid="32919f">
 <Title>Commission des traités de la Colombie-Britannique, Loi sur la</Title>
 <ChapterNumber>1995, ch. 45</ChapterNumber>
-<FlicsAlpha>1995, ch. 45</FlicsAlpha>
+<FlicsAlpha>B-8.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="336192f">
 <Title>Commission du droit du Canada, Loi concernant la</Title>
 <ChapterNumber>1996, ch. 9</ChapterNumber>
-<FlicsAlpha>1996, ch. 9</FlicsAlpha>
+<FlicsAlpha>L-6.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="418004f">
 <Title>Commission du parc international Roosevelt de Campobello, Loi sur la</Title>
 <ChapterNumber>1964-65, ch. 19</ChapterNumber>
-<FlicsAlpha>1964-65, ch. 19</FlicsAlpha>
+<FlicsAlpha>R-8.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="264062f">
 <Title>Commission frontalière, Loi sur la</Title>
@@ -1448,7 +1448,7 @@
 <Statute statuteid="434398f">
 <Title>Communication d’information ayant trait à la sécurité du Canada, Loi sur la</Title>
 <ChapterNumber>2015, ch. 20, art. 2</ChapterNumber>
-<FlicsAlpha>2015, ch. 20, art. 2</FlicsAlpha>
+<FlicsAlpha>S-6.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Compagnies de l’État, voir Fonctionnement des sociétés du secteur public, Loi sur le</Title>
@@ -1468,7 +1468,7 @@
 <Statute statuteid="221011f">
 <Title>Compétence des premières nations en matière d’éducation en Colombie-Britannique, Loi sur la</Title>
 <ChapterNumber>2006, ch. 10</ChapterNumber>
-<FlicsAlpha>2006, ch. 10</FlicsAlpha>
+<FlicsAlpha>F-11.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="139040f">
 <Title>Compétence extracôtière du Canada pour les douanes et l’accise, Loi sur la</Title>
@@ -1503,12 +1503,12 @@
 <Statute statuteid="420838f">
 <Title>Conférences maritimes, Loi dérogatoire de 1987 sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 17 (3e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 17 (3e suppl.)</FlicsAlpha>
+<FlicsAlpha>S-10.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="89863f">
 <Title>Conflits d’intérêts, Loi sur les</Title>
 <ChapterNumber>2006, ch. 9, art. 2 </ChapterNumber>
-<FlicsAlpha>2006, ch. 9, art. 2 </FlicsAlpha>
+<FlicsAlpha>C-36.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="29708f">
 <Title>Connaissements, Loi sur les</Title>
@@ -1553,7 +1553,7 @@
 <Statute statuteid="1439175f">
 <Title>Conseil national de réconciliation, Loi portant sur un</Title>
 <ChapterNumber>2024, ch. 8</ChapterNumber>
-<FlicsAlpha>2024, ch. 8</FlicsAlpha>
+<FlicsAlpha>N-4.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Conservation des documents, Loi modifiant la législation</Title>
@@ -1563,17 +1563,17 @@
 <Statute statuteid="166706f">
 <Title>Continuation de la pension des services de défense, Loi sur la</Title>
 <ChapterNumber>S.R.C. 1970, ch. D-3</ChapterNumber>
-<FlicsAlpha>D-3</FlicsAlpha>
+<FlicsAlpha>D-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="410398f">
 <Title>Continuation des pensions de la Gendarmerie royale du Canada, Loi sur la</Title>
 <ChapterNumber>S.R.C. 1970, ch. R-10</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. R-10</FlicsAlpha>
+<FlicsAlpha>R-10.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="91568f">
 <Title>Contraventions, Loi sur les</Title>
 <ChapterNumber>1992, ch. 47</ChapterNumber>
-<FlicsAlpha>1992, ch. 47</FlicsAlpha>
+<FlicsAlpha>C-38.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Contrebande (États-Unis)</Title>
@@ -1598,12 +1598,12 @@
 <Statute statuteid="180589f">
 <Title>Contrôle des dépenses, Loi sur le</Title>
 <ChapterNumber>2009, ch. 2, art. 393</ChapterNumber>
-<FlicsAlpha>2009, ch. 2, art. 393</FlicsAlpha>
+<FlicsAlpha>E-15.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="246381f">
 <Title>Contrôle des renseignements relatifs aux matières dangereuses, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 24 (3e suppl.), partie III</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 24 (3e suppl.), partie III</FlicsAlpha>
+<FlicsAlpha>H-2.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="82926f">
 <Title>Convention Canada-Royaume-Uni relative aux jugements en matière civile et commerciale, Loi sur la</Title>
@@ -1623,12 +1623,12 @@
 <Statute statuteid="451128f">
 <Title>Convention des Nations Unies concernant les sentences arbitrales étrangères, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 16 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 16 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>U-2.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="269895f">
 <Title>Convention relative aux contrats de vente internationale de marchandises, Loi sur la</Title>
 <ChapterNumber>1991, ch. 13</ChapterNumber>
-<FlicsAlpha>1991, ch. 13</FlicsAlpha>
+<FlicsAlpha>I-20.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Convention relative aux ports de l’Ontario, Loi sur la</Title>
@@ -1643,7 +1643,7 @@
 <Statute statuteid="78172f">
 <Title>Convention sur les armes chimiques, Loi de mise en oeuvre de la</Title>
 <ChapterNumber>1995, ch. 25</ChapterNumber>
-<FlicsAlpha>1995, ch. 25</FlicsAlpha>
+<FlicsAlpha>C-27.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Convention sur les mines antipersonnel, voir Mines antipersonnel, Loi de mise en oeuvre de la Convention sur les</Title>
@@ -1673,12 +1673,12 @@
 <Statute statuteid="99700f">
 <Title>Coopératives de l’énergie, Loi sur les</Title>
 <ChapterNumber>1980-81-82-83, ch. 108</ChapterNumber>
-<FlicsAlpha>1980-81-82-83, ch. 108</FlicsAlpha>
+<FlicsAlpha>C-41.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="43846f">
 <Title>Coopératives, Loi canadienne sur les</Title>
 <ChapterNumber>1998, ch. 1</ChapterNumber>
-<FlicsAlpha>1998, ch. 1</FlicsAlpha>
+<FlicsAlpha>C-1.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Copropriété, Loi de validation des ordonnances sur la, voir Ordonnances sur la copropriété, Loi de validation sur les</Title>
@@ -1693,12 +1693,12 @@
 <Statute statuteid="1402181f">
 <Title>Corporation d’innovation du Canada, Lois sur les</Title>
 <ChapterNumber>2023, ch. 26, art. 238</ChapterNumber>
-<FlicsAlpha>2023, ch. 26, art. 238</FlicsAlpha>
+<FlicsAlpha>C-6.19</FlicsAlpha>
 </Statute>
 <Statute statuteid="1555051f">
 <Title>Corporation de développement des investissements du Canada, Loi sur la </Title>
 <ChapterNumber>2026, ch. 3, art. 386</ChapterNumber>
-<FlicsAlpha>2026, ch. 3, art. 386</FlicsAlpha>
+<FlicsAlpha>C-3.43</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Corporation de développement du Canada, voir Réorganisation de la Corporation du développement</Title>
@@ -1708,12 +1708,12 @@
 <Statute statuteid="">
 <Title>Corps féminin de la Marine royale et le South African Military Nursing Service (Service sud-africain d’infirmières militaires) (Prestations), Loi sur le</Title>
 <ChapterNumber>S.R.C. 1952, ch. 297</ChapterNumber>
-<FlicsAlpha>S.R.C. 1952, ch. 297</FlicsAlpha>
+<FlicsAlpha>W-11.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="109264f">
 <Title>Corruption d’agents publics étrangers, Loi sur la</Title>
 <ChapterNumber>1998, ch. 34</ChapterNumber>
-<FlicsAlpha>1998, ch. 34</FlicsAlpha>
+<FlicsAlpha>C-45.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="448092f">
 <Title>Cour canadienne de l’impôt, Loi sur la</Title>
@@ -1723,7 +1723,7 @@
 <Statute statuteid="174171f">
 <Title>Cour de l’Échiquier, Loi sur la</Title>
 <ChapterNumber>S.R.C. 1970, ch. E-11</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. E-11</FlicsAlpha>
+<FlicsAlpha>E-13.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Cour du banc de la reine de la province de Québec, Loi portant revision de la mention</Title>
@@ -1778,7 +1778,7 @@
 <Statute statuteid="111547f">
 <Title>Crimes contre l’humanité et les crimes de guerre, Loi sur les</Title>
 <ChapterNumber>2000, ch. 24</ChapterNumber>
-<FlicsAlpha>2000, ch. 24</FlicsAlpha>
+<FlicsAlpha>C-45.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Crimes de guerre</Title>
@@ -1788,34 +1788,34 @@
 <Statute statuteid="">
 <Title>Cris et les Naskapis du Québec, Loi sur les </Title>
 <ChapterNumber>Cris et les Naskapis du Québec, Loi sur les </ChapterNumber>
-<FlicsAlpha>1984, ch. 18</FlicsAlpha>
+<FlicsAlpha>C-45.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="144250f">
 <Title>Croissance économique et la prospérité Canada-Corée, Loi sur la</Title>
 <ChapterNumber>2014, ch. 28</ChapterNumber>
-<FlicsAlpha>2014, ch. 28</FlicsAlpha>
+<FlicsAlpha>C-6.48</FlicsAlpha>
 </Statute>
 <Statute statuteid="142582f">
 <Title>Croissance économique et la prospérité Canada-Honduras, Loi sur la</Title>
 <ChapterNumber>2014, ch. 14</ChapterNumber>
-<FlicsAlpha>2014, ch. 14</FlicsAlpha>
+<FlicsAlpha>C-6.10</FlicsAlpha>
 </Statute>
 <Statute statuteid="144101f">
 <Title>Croissance économique et la prospérité Canada-Jordanie, Loi sur la</Title>
 <ChapterNumber>2012, ch. 18</ChapterNumber>
-<FlicsAlpha>2012, ch. 18</FlicsAlpha>
+<FlicsAlpha>C-6.45</FlicsAlpha>
 </Statute>
 <Statute statuteid="160810f">
 <Title>Croissance économique et la prospérité Canada-Panama, Loi sur la</Title>
 <ChapterNumber>2012, ch. 26</ChapterNumber>
-<FlicsAlpha>2012, ch. 26</FlicsAlpha>
+<FlicsAlpha>C-7.95</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="D">
 <Statute statuteid="359020f">
 <Title>Déchets de combustible nucléaire, Loi sur les</Title>
 <ChapterNumber>2002, ch. 23</ChapterNumber>
-<FlicsAlpha>2002, ch. 23</FlicsAlpha>
+<FlicsAlpha>N-27.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Décision de la Cour suprême du Canada dans l’affaire R. c. Shoker, Loi donnant suite à la voir Code Criminel </Title>
@@ -1825,22 +1825,22 @@
 <Statute statuteid="60154f">
 <Title>Déclaration canadienne des droits</Title>
 <ChapterNumber>1960, ch. 44 (voir aussi Appendice III des L.R. (1985)) — 1960, ch. 44</ChapterNumber>
-<FlicsAlpha>1960, ch. 44</FlicsAlpha>
+<FlicsAlpha>C-12.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1290646f">
 <Title>Déclaration des Nations Unies sur les droits des peuples autochtones, Loi concernant la</Title>
 <ChapterNumber>2021, ch. 14</ChapterNumber>
-<FlicsAlpha>2021, ch. 14</FlicsAlpha>
+<FlicsAlpha>U-2.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="270772f">
 <Title>Déclaration obligatoire de matériel d’abus et d’exploitation pédosexuels sur Internet par les personnes qui fournissent des services Internet, Loi concernant la</Title>
 <ChapterNumber>2011, ch. 4</ChapterNumber>
-<FlicsAlpha>2011, ch. 4</FlicsAlpha>
+<FlicsAlpha>I-20.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Déclarations des personnes morales et des syndicats, Loi sur les</Title>
 <ChapterNumber>Déclarations des personnes morales et des syndica</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. C-43</FlicsAlpha>
+<FlicsAlpha>C-43</FlicsAlpha>
 </Statute>
 <Statute statuteid="102704f">
 <Title>Déclarations des personnes morales, Loi sur les</Title>
@@ -1880,7 +1880,7 @@
 <Statute statuteid="426731f">
 <Title>Dépenses publiques, Loi limitant les</Title>
 <ChapterNumber>1992, ch. 19</ChapterNumber>
-<FlicsAlpha>1992, ch. 19</FlicsAlpha>
+<FlicsAlpha>S-15.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="416668f">
 <Title>Déplacement des lignes de chemin de fer et les croisements de chemin de fer, Loi sur le</Title>
@@ -1900,12 +1900,12 @@
 <Statute statuteid="218557f">
 <Title>Développement commercial et industriel des premières nations, Loi sur le</Title>
 <ChapterNumber>2005, ch. 53</ChapterNumber>
-<FlicsAlpha>2005, ch. 53</FlicsAlpha>
+<FlicsAlpha>F-11.64</FlicsAlpha>
 </Statute>
 <Statute statuteid="1372229f">
 <Title>Développement d’une économie verte dans les Prairies, Loi sur le</Title>
 <ChapterNumber>2022, ch. 21</ChapterNumber>
-<FlicsAlpha>2022, ch. 21</FlicsAlpha>
+<FlicsAlpha>B-9.88</FlicsAlpha>
 </Statute>
 <Statute statuteid="227315f">
 <Title>Développement de la pêche, Loi sur le</Title>
@@ -1925,7 +1925,7 @@
 <Statute statuteid="234639f">
 <Title>Développement durable, Loi fédérale sur le</Title>
 <ChapterNumber>2008, ch. 33</ChapterNumber>
-<FlicsAlpha>2008, ch. 33</FlicsAlpha>
+<FlicsAlpha>F-8.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Développement et les prêts municipaux, Loi sur le</Title>
@@ -1945,7 +1945,7 @@
 <Statute statuteid="168114f">
 <Title>Directeur des poursuites pénales, Loi sur le</Title>
 <ChapterNumber>2006, ch. 9, art. 121</ChapterNumber>
-<FlicsAlpha>2006, ch. 9, art. 121</FlicsAlpha>
+<FlicsAlpha>D-2.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="410142f">
 <Title>Dispositifs émettant des radiations, Loi sur les</Title>
@@ -1955,7 +1955,7 @@
 <Statute statuteid="339946f">
 <Title>Dispositions supplémentaires du Manitoba, Loi des</Title>
 <ChapterNumber>S.R. 1927, ch. 124</ChapterNumber>
-<FlicsAlpha>S.R. 1927, ch. 124</FlicsAlpha>
+<FlicsAlpha>M-0.54</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Dissolution de la société Canagrex, Loi sur la</Title>
@@ -1975,17 +1975,17 @@
 <Statute statuteid="132099f">
 <Title>Dissolution ou la cession de sociétés d’État, Loi sur la</Title>
 <ChapterNumber>1991, ch. 38</ChapterNumber>
-<FlicsAlpha>1991, ch. 38</FlicsAlpha>
+<FlicsAlpha>C-49.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="456888f">
 <Title>Diversification de l’économie de l’Ouest canadien, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 11 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 11 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>W-6.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="168579f">
 <Title>Divorce, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 3 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 3 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>D-3.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="391549f">
 <Title>Documents publics, Loi sur les</Title>
@@ -2000,12 +2000,12 @@
 <Statute statuteid="135701f">
 <Title>Douanes, Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 1 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 1 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>C-52.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="373493f">
 <Title>Drapeau national du Canada, Loi sur le</Title>
 <ChapterNumber>2012, ch. 12</ChapterNumber>
-<FlicsAlpha>2012, ch. 12</FlicsAlpha>
+<FlicsAlpha>N-8.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Drapeau national du Canada, voir Normes de fabrication du drapeau national du Canada, Loi sur les</Title>
@@ -2015,7 +2015,7 @@
 <Statute statuteid="92125f">
 <Title>Drogues et autres substances, Loi réglementant certaines</Title>
 <ChapterNumber>1996, ch. 19</ChapterNumber>
-<FlicsAlpha>1996, ch. 19</FlicsAlpha>
+<FlicsAlpha>C-38.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Droit criminel, Loi de 2001 modifiant le</Title>
@@ -2045,12 +2045,12 @@
 <Statute statuteid="1504f">
 <Title>Droit pour la sécurité des passagers du transport aérien, Loi sur le</Title>
 <ChapterNumber>2002, ch. 9, art. 5</ChapterNumber>
-<FlicsAlpha>2002, ch. 9, art. 5</FlicsAlpha>
+<FlicsAlpha>A-10.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="421396f">
 <Title>Droits d’exportation de produits de bois d’oeuvre, Loi de 2006 sur les</Title>
 <ChapterNumber>2006, ch. 13</ChapterNumber>
-<FlicsAlpha>2006, ch. 13</FlicsAlpha>
+<FlicsAlpha>S-12.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="250616f">
 <Title>Droits de la personne, Loi canadienne sur les</Title>
@@ -2060,7 +2060,7 @@
 <Statute statuteid="433626f">
 <Title>Droits fonciers issus de traités en Saskatchewan, Loi sur les</Title>
 <ChapterNumber>1993, ch. 11</ChapterNumber>
-<FlicsAlpha>1993, ch. 11</FlicsAlpha>
+<FlicsAlpha>S-4.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Droits successoraux, Loi fédérale sur les (voir Biens transmis par décès)</Title>
@@ -2092,7 +2092,7 @@
 <Statute statuteid="363416f">
 <Title>Eaux du Nunavut et le Tribunal des droits de surface du Nunavut, Loi sur les</Title>
 <ChapterNumber>2002, ch. 10</ChapterNumber>
-<FlicsAlpha>2002, ch. 10</FlicsAlpha>
+<FlicsAlpha>N-28.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Eaux limitrophes internationales, Loi du traité des</Title>
@@ -2122,17 +2122,17 @@
 <Statute statuteid="349554f">
 <Title>Éducation des Mi’kmaq, Loi sur l’</Title>
 <ChapterNumber>1998, ch. 24</ChapterNumber>
-<FlicsAlpha>1998, ch. 24</FlicsAlpha>
+<FlicsAlpha>M-7.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="213432f">
 <Title>Efficacité énergétique, Loi sur l’</Title>
 <ChapterNumber>1992, ch. 36</ChapterNumber>
-<FlicsAlpha>1992, ch. 36</FlicsAlpha>
+<FlicsAlpha>E-6.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="172487f">
 <Title>Efficacité et la capacité d’adaptation de l’économie canadienne par la réglementation de certaines pratiques qui découragent l’exercice des activités commerciales par voie électronique et modifiant la Loi sur le Conseil de la radiodiffusion et des télécommunications canadiennes, la Loi sur la concurrence, la Loi sur la protection des renseignements personnels et les documents électroniques et la Loi sur les télécommunications, Loi visant à promouvoir l’</Title>
 <ChapterNumber>2010, ch. 23</ChapterNumber>
-<FlicsAlpha>2010, ch. 23</FlicsAlpha>
+<FlicsAlpha>E-1.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Égalité réelle entre les langues officielles du Canada, Loi visant l’</Title>
@@ -2152,17 +2152,17 @@
 <Statute statuteid="357049f">
 <Title>Émission et la vente des actions de la Commission d’énergie du Nord canadien, Loi autorisant l’</Title>
 <ChapterNumber>1988, ch. 12</ChapterNumber>
-<FlicsAlpha>1988, ch. 12</FlicsAlpha>
+<FlicsAlpha>N-24.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="394455f">
 <Title>Emploi dans la fonction publique, Loi sur l’</Title>
 <ChapterNumber>2003, ch. 22, art. 12 et 13</ChapterNumber>
-<FlicsAlpha>2003, ch. 22, art. 12 et 13</FlicsAlpha>
+<FlicsAlpha>P-33.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="325886f">
 <Title>Emploi et la croissance économique, Loi sur l’</Title>
 <ChapterNumber>2010, ch. 12</ChapterNumber>
-<FlicsAlpha>2010, ch. 12</FlicsAlpha>
+<FlicsAlpha>J-0.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Emploi et la croissance, Loi de 2012 sur l’</Title>
@@ -2172,12 +2172,12 @@
 <Statute statuteid="326965f">
 <Title>Emploi, la croissance et la prospérité économique durable, Loi sur l’</Title>
 <ChapterNumber>2012, ch. 19</ChapterNumber>
-<FlicsAlpha>2012, ch. 19</FlicsAlpha>
+<FlicsAlpha>J-0.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1448652f">
 <Title>Emplois durables, Loi canadienne sur les</Title>
 <ChapterNumber>2024, ch. 13</ChapterNumber>
-<FlicsAlpha>2024, ch. 13</FlicsAlpha>
+<FlicsAlpha>C-23.25</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Emprunt</Title>
@@ -2187,7 +2187,7 @@
 <Statute statuteid="29737f">
 <Title>Emprunts, Loi autorisant certains</Title>
 <ChapterNumber>2017, ch. 20, art. 103</ChapterNumber>
-<FlicsAlpha>2017, ch. 20, art. 103</FlicsAlpha>
+<FlicsAlpha>B-6.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="6818f">
 <Title>Énergie nucléaire, Loi sur l’</Title>
@@ -2197,7 +2197,7 @@
 <Statute statuteid="1136996f">
 <Title>Enfants, les jeunes et les familles des Premières Nations, des Inuits et des Métis, Loi concernant les</Title>
 <ChapterNumber>2019, ch. 24</ChapterNumber>
-<FlicsAlpha>2019, ch. 24</FlicsAlpha>
+<FlicsAlpha>F-11.73</FlicsAlpha>
 </Statute>
 <Statute statuteid="216510f">
 <Title>Engrais, Loi sur les</Title>
@@ -2217,7 +2217,7 @@
 <Statute statuteid="435406f">
 <Title>Enregistrement de renseignements sur les délinquants sexuels, Loi sur l’</Title>
 <ChapterNumber>2004, ch. 10</ChapterNumber>
-<FlicsAlpha>2004, ch. 10</FlicsAlpha>
+<FlicsAlpha>S-8.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Enregistrement des lobbyistes, Loi sur l’</Title>
@@ -2227,7 +2227,7 @@
 <Statute statuteid="78039f">
 <Title>Enregistrement des organismes de bienfaisance (renseignements de sécurité), Loi sur l’</Title>
 <ChapterNumber>2001, ch. 41, art. 113</ChapterNumber>
-<FlicsAlpha>2001, ch. 41, art. 113</FlicsAlpha>
+<FlicsAlpha>C-27.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="228960f">
 <Title>Enrôlement à l’étranger, Loi sur l’</Title>
@@ -2237,12 +2237,12 @@
 <Statute statuteid="345698f">
 <Title>Entraide juridique en matière criminelle, Loi sur l’</Title>
 <ChapterNumber>L.R. (1985), ch. 30 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 30 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>M-13.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="23608f">
 <Title>Entreprise de force motrice de Beechwood</Title>
 <ChapterNumber>1957-58, ch. 26</ChapterNumber>
-<FlicsAlpha>1957-58, ch. 26</FlicsAlpha>
+<FlicsAlpha>B-3.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Environnement canadien, semaine</Title>
@@ -2257,17 +2257,17 @@
 <Statute statuteid="80789f">
 <Title>Épargne-études, Loi canadienne sur l’</Title>
 <ChapterNumber>2004, ch. 26</ChapterNumber>
-<FlicsAlpha>2004, ch. 26</FlicsAlpha>
+<FlicsAlpha>C-3.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="80599f">
 <Title>Épargne-invalidité, Loi canadienne sur l’</Title>
 <ChapterNumber>2007, ch. 35, art. 136</ChapterNumber>
-<FlicsAlpha>2007, ch. 35, art. 136</FlicsAlpha>
+<FlicsAlpha>C-3.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1100962f">
 <Title>Épaves et les bâtiments abandonnés ou dangereux, Loi sur les</Title>
 <ChapterNumber>2019, ch. 1</ChapterNumber>
-<FlicsAlpha>2019, ch. 1</FlicsAlpha>
+<FlicsAlpha>W-12.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Équité à l’égard des victimes de délinquants violents, Loi sur l’ voir Loi sur le système correctionnel et la mise en liberté sous condition</Title>
@@ -2282,12 +2282,12 @@
 <Statute statuteid="392488f">
 <Title>Équité dans la rémunération du secteur public, Loi sur l’</Title>
 <ChapterNumber>2009, ch. 2, art. 394</ChapterNumber>
-<FlicsAlpha>2009, ch. 2, art. 394</FlicsAlpha>
+<FlicsAlpha>P-31.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="209705f">
 <Title>Équité en matière d’emploi, Loi sur l’</Title>
 <ChapterNumber>1995, ch. 44</ChapterNumber>
-<FlicsAlpha>1995, ch. 44</FlicsAlpha>
+<FlicsAlpha>E-5.401</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Équité entre les sexes relativement à l’inscription au registre des Indiens, Loi sur l’</Title>
@@ -2307,12 +2307,12 @@
 <Statute statuteid="400745f">
 <Title>Équité salariale, Loi sur l’</Title>
 <ChapterNumber>2018, ch. 27, art. 416</ChapterNumber>
-<FlicsAlpha>2018, ch. 27, art. 416</FlicsAlpha>
+<FlicsAlpha>P-4.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="424246f">
 <Title>Espèces en péril, Loi sur les</Title>
 <ChapterNumber>2002, ch. 29</ChapterNumber>
-<FlicsAlpha>2002, ch. 29</FlicsAlpha>
+<FlicsAlpha>S-15.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="458215f">
 <Title>Espèces sauvages du Canada, Loi sur les</Title>
@@ -2322,12 +2322,12 @@
 <Statute statuteid="422738f">
 <Title>Établissement de soldats, Loi d’</Title>
 <ChapterNumber>S.R. 1927, ch. 188</ChapterNumber>
-<FlicsAlpha>S.R. 1927, ch. 188</FlicsAlpha>
+<FlicsAlpha>S-12.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="232803f">
 <Title>État de stress post-traumatique, Loi sur le cadre fédéral relatif à l’</Title>
 <ChapterNumber>2018, ch. 13</ChapterNumber>
-<FlicsAlpha>2018, ch. 13</FlicsAlpha>
+<FlicsAlpha>F-7.38</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>États-Unis, Exécution du traité relatif à la contrebande</Title>
@@ -2342,27 +2342,27 @@
 <Statute statuteid="1146396f">
 <Title>Évaluation d’impact, Loi sur l’</Title>
 <ChapterNumber>2019, ch. 28, art. 1</ChapterNumber>
-<FlicsAlpha>2019, ch. 28, art. 1</FlicsAlpha>
+<FlicsAlpha>I-2.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="461665f">
 <Title>Évaluation environnementale et socioéconomique au Yukon, Loi sur l’</Title>
 <ChapterNumber>2003, ch. 7</ChapterNumber>
-<FlicsAlpha>2003, ch. 7</FlicsAlpha>
+<FlicsAlpha>Y-2.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1156375f">
 <Title>Éviter la complicité dans les cas de mauvais traitements infligés par des entités étrangères, Loi visant à</Title>
 <ChapterNumber>2019, ch. 13, art. 49.1</ChapterNumber>
-<FlicsAlpha>2019, ch. 13, art. 49.1</FlicsAlpha>
+<FlicsAlpha>A-18.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1281353f">
 <Title>Exécution de l’énoncé économique 2020, Loi d’</Title>
 <ChapterNumber>2021, ch. 7</ChapterNumber>
-<FlicsAlpha>2021, ch. 7</FlicsAlpha>
+<FlicsAlpha>E-1.45</FlicsAlpha>
 </Statute>
 <Statute statuteid="1372334f">
 <Title>Exécution de l’énoncé économique de l’automne</Title>
 <ChapterNumber>2022, ch. 19</ChapterNumber>
-<FlicsAlpha>2022, ch. 19</FlicsAlpha>
+<FlicsAlpha>F-0.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution de l’énoncé économique de l’automne 2023</Title>
@@ -2377,7 +2377,7 @@
 <Statute statuteid="1339558f">
 <Title>Exécution de la mise à jour économique et budgétaire de 2021, Loi d’</Title>
 <ChapterNumber>2022, ch. 5</ChapterNumber>
-<FlicsAlpha>2022, ch. 5</FlicsAlpha>
+<FlicsAlpha>E-0.93</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution du budget 1991, Loi d’</Title>
@@ -2392,7 +2392,7 @@
 <Statute statuteid="34173f">
 <Title>Exécution du budget 1995, Loi d’</Title>
 <ChapterNumber>1995, ch. 17</ChapterNumber>
-<FlicsAlpha>1995, ch. 17</FlicsAlpha>
+<FlicsAlpha>B-9.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution du budget de 1996, Loi d’</Title>
@@ -2402,52 +2402,52 @@
 <Statute statuteid="34251f">
 <Title>Exécution du budget de 1997, Loi d’</Title>
 <ChapterNumber>1997, ch. 26</ChapterNumber>
-<FlicsAlpha>1997, ch. 26</FlicsAlpha>
+<FlicsAlpha>B-9.81</FlicsAlpha>
 </Statute>
 <Statute statuteid="34699f">
 <Title>Exécution du budget de 1998, Loi d’</Title>
 <ChapterNumber>1998, ch. 21</ChapterNumber>
-<FlicsAlpha>1998, ch. 21</FlicsAlpha>
+<FlicsAlpha>B-9.82</FlicsAlpha>
 </Statute>
 <Statute statuteid="34823f">
 <Title>Exécution du budget de 1999, Loi d’</Title>
 <ChapterNumber>1999, ch. 26</ChapterNumber>
-<FlicsAlpha>1999, ch. 26</FlicsAlpha>
+<FlicsAlpha>B-9.83</FlicsAlpha>
 </Statute>
 <Statute statuteid="34872f">
 <Title>Exécution du budget de 2000, Loi d’</Title>
 <ChapterNumber>2000, ch. 14</ChapterNumber>
-<FlicsAlpha>2000, ch. 14</FlicsAlpha>
+<FlicsAlpha>B-9.84</FlicsAlpha>
 </Statute>
 <Statute statuteid="35031f">
 <Title>Exécution du budget de 2001, Loi d’</Title>
 <ChapterNumber>2002, ch. 9</ChapterNumber>
-<FlicsAlpha>2002, ch. 9</FlicsAlpha>
+<FlicsAlpha>B-9.85</FlicsAlpha>
 </Statute>
 <Statute statuteid="35090f">
 <Title>Exécution du budget de 2003, Loi d’</Title>
 <ChapterNumber>2003, ch. 15</ChapterNumber>
-<FlicsAlpha>2003, ch. 15</FlicsAlpha>
+<FlicsAlpha>B-9.851</FlicsAlpha>
 </Statute>
 <Statute statuteid="35315f">
 <Title>Exécution du budget de 2004, Loi d’</Title>
 <ChapterNumber>2004, ch. 22</ChapterNumber>
-<FlicsAlpha>2004, ch. 22</FlicsAlpha>
+<FlicsAlpha>B-9.852</FlicsAlpha>
 </Statute>
 <Statute statuteid="35433f">
 <Title>Exécution du budget de 2004, Loi no 2 d’</Title>
 <ChapterNumber>2005, ch. 19</ChapterNumber>
-<FlicsAlpha>2005, ch. 19</FlicsAlpha>
+<FlicsAlpha>B-9.853</FlicsAlpha>
 </Statute>
 <Statute statuteid="35526f">
 <Title>Exécution du budget de 2005</Title>
 <ChapterNumber>2005, ch. 30</ChapterNumber>
-<FlicsAlpha>2005, ch. 30</FlicsAlpha>
+<FlicsAlpha>B-9.854</FlicsAlpha>
 </Statute>
 <Statute statuteid="35819f">
 <Title>Exécution du budget de 2006</Title>
 <ChapterNumber>2006, ch. 4</ChapterNumber>
-<FlicsAlpha>2006, ch. 4</FlicsAlpha>
+<FlicsAlpha>B-9.855</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution du budget de 2006, Loi no 2 d’</Title>
@@ -2457,17 +2457,17 @@
 <Statute statuteid="36144f">
 <Title>Exécution du budget de 2007, Loi d’</Title>
 <ChapterNumber>2007, ch. 29</ChapterNumber>
-<FlicsAlpha>2007, ch. 29</FlicsAlpha>
+<FlicsAlpha>B-9.856</FlicsAlpha>
 </Statute>
 <Statute statuteid="36447f">
 <Title>Exécution du budget de 2008, Loi d’</Title>
 <ChapterNumber>2008, ch. 28</ChapterNumber>
-<FlicsAlpha>2008, ch. 28</FlicsAlpha>
+<FlicsAlpha>B-9.857</FlicsAlpha>
 </Statute>
 <Statute statuteid="36755f">
 <Title>Exécution du budget de 2009, Loi d’</Title>
 <ChapterNumber>2009, ch. 2</ChapterNumber>
-<FlicsAlpha>2009, ch. 2</FlicsAlpha>
+<FlicsAlpha>B-9.858</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution du budget de 2016, Loi no 1 d’</Title>
@@ -2482,17 +2482,17 @@
 <Statute statuteid="37435f">
 <Title>Exécution du budget de 2017, Loi no 1 d’</Title>
 <ChapterNumber>2017, ch. 20</ChapterNumber>
-<FlicsAlpha>2017, ch. 20</FlicsAlpha>
+<FlicsAlpha>B-9.859</FlicsAlpha>
 </Statute>
 <Statute statuteid="38132f">
 <Title>Exécution du budget de 2017, Loi no 2 d’</Title>
 <ChapterNumber>2017, ch. 33</ChapterNumber>
-<FlicsAlpha>2017, ch. 33</FlicsAlpha>
+<FlicsAlpha>B-9.8591</FlicsAlpha>
 </Statute>
 <Statute statuteid="38485f">
 <Title>Exécution du budget de 2018, Loi no 1 d’</Title>
 <ChapterNumber>2018, ch. 12</ChapterNumber>
-<FlicsAlpha>2018, ch. 12</FlicsAlpha>
+<FlicsAlpha>B-9.8592</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution du budget de 2018, Loi no 2 d’</Title>
@@ -2502,17 +2502,17 @@
 <Statute statuteid="1141299f">
 <Title>Exécution du budget de 2019, Loi no 1 d’</Title>
 <ChapterNumber>2019, ch. 29</ChapterNumber>
-<FlicsAlpha>2019, ch. 29</FlicsAlpha>
+<FlicsAlpha>B-9.8593</FlicsAlpha>
 </Statute>
 <Statute statuteid="1295155f">
 <Title>Exécution du budget de 2021, Loi no 1 d’</Title>
 <ChapterNumber>2021, ch. 23</ChapterNumber>
-<FlicsAlpha>2021, ch. 23</FlicsAlpha>
+<FlicsAlpha>B-9.8594</FlicsAlpha>
 </Statute>
 <Statute statuteid="1344873f">
 <Title>Exécution du budget de 2022, Loi no 1 d’</Title>
 <ChapterNumber>2022, ch. 10</ChapterNumber>
-<FlicsAlpha>2022, ch. 10</FlicsAlpha>
+<FlicsAlpha>B-9.8595</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Exécution du budget de 2023, Loi no 1 d’</Title>
@@ -2522,17 +2522,17 @@
 <Statute statuteid="1454533f">
 <Title>Exécution du budget de 2024, Loi no 1 d’</Title>
 <ChapterNumber>2024, ch. 17</ChapterNumber>
-<FlicsAlpha>2024, ch. 17</FlicsAlpha>
+<FlicsAlpha>B-9.8596</FlicsAlpha>
 </Statute>
 <Statute statuteid="1549621f">
 <Title>Exécution du budget de 2025, Loi no 1 d'</Title>
 <ChapterNumber>2026, ch. 3</ChapterNumber>
-<FlicsAlpha>2026, ch. 3</FlicsAlpha>
+<FlicsAlpha>B-9.8598</FlicsAlpha>
 </Statute>
 <Statute statuteid="33875f">
 <Title>Exécution du budget et de l’énoncé économique de 2007, Loi d’</Title>
 <ChapterNumber>2007, ch. 35</ChapterNumber>
-<FlicsAlpha>2007, ch. 35</FlicsAlpha>
+<FlicsAlpha>B-9.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="83807f">
 <Title>Exigence de clarté formulée par la Cour suprême du Canada dans son avis sur le Renvoi sur la sécession du Québec, Loi donnant effet à l’</Title>
@@ -2547,7 +2547,7 @@
 <Statute statuteid="247848f">
 <Title>Exploitation du champ Hibernia, Loi sur l’</Title>
 <ChapterNumber>1990, ch. 41</ChapterNumber>
-<FlicsAlpha>1990, ch. 41</FlicsAlpha>
+<FlicsAlpha>H-3.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="196904f">
 <Title>Explosifs, Loi sur les</Title>
@@ -2562,7 +2562,7 @@
 <Statute statuteid="197285f">
 <Title>Exportation et l’importation des diamants bruts, Loi sur l’</Title>
 <ChapterNumber>2002, ch. 25</ChapterNumber>
-<FlicsAlpha>2002, ch. 25</FlicsAlpha>
+<FlicsAlpha>E-18.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="197595f">
 <Title>Exportations, Loi sur les</Title>
@@ -2577,7 +2577,7 @@
 <Statute statuteid="207399f">
 <Title>Extradition, Loi sur l’</Title>
 <ChapterNumber>1999, ch. 18</ChapterNumber>
-<FlicsAlpha>1999, ch. 18</FlicsAlpha>
+<FlicsAlpha>E-23.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="207399f">
 <Title>Extradition, Loi sur l’</Title>
@@ -2609,12 +2609,12 @@
 <Statute statuteid="52679f">
 <Title>Financement des petites entreprises du Canada, Loi sur le</Title>
 <ChapterNumber>1998, ch. 36</ChapterNumber>
-<FlicsAlpha>1998, ch. 36</FlicsAlpha>
+<FlicsAlpha>C-10.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="142547f">
 <Title>Financement des soins de santé ainsi que du développement de la petite enfance et d'autres services sociaux au Canada, Loi sur le</Title>
 <ChapterNumber>2000, ch. 35</ChapterNumber>
-<FlicsAlpha>2000, ch. 35</FlicsAlpha>
+<FlicsAlpha>C-6.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="394318f">
 <Title>Fonctionnaires publics, Loi sur les</Title>
@@ -2634,37 +2634,37 @@
 <Statute statuteid="72079f">
 <Title>Fondation canadienne des relations raciales, Loi sur la</Title>
 <ChapterNumber>1991, ch. 8</ChapterNumber>
-<FlicsAlpha>1991, ch. 8</FlicsAlpha>
+<FlicsAlpha>C-21.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="132545f">
 <Title>Fondation du Canada pour l’appui technologique au développement durable, Loi sur la</Title>
 <ChapterNumber>2001, ch. 23</ChapterNumber>
-<FlicsAlpha>2001, ch. 23</FlicsAlpha>
+<FlicsAlpha>C-5.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="328233f">
 <Title>Fondation Jules et Paul-Émile Léger, Loi sur la</Title>
 <ChapterNumber>1980-81-82-83, ch. 85</ChapterNumber>
-<FlicsAlpha>1980-81-82-83, ch. 85</FlicsAlpha>
+<FlicsAlpha>J-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="410026f">
 <Title>Fonds canadien de recherches de la reine Elizabeth II, Loi sur le</Title>
 <ChapterNumber>S.R.C. 1970, ch. Q-1</ChapterNumber>
-<FlicsAlpha>Q-1</FlicsAlpha>
+<FlicsAlpha>Q-1.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="132925f">
 <Title>Fonds canadien pour l’Afrique, Loi sur le</Title>
 <ChapterNumber>2002, ch. 9, art. 45</ChapterNumber>
-<FlicsAlpha>2002, ch. 9, art. 45</FlicsAlpha>
+<FlicsAlpha>C-5.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="52873f">
 <Title>Fonds canadien sur l’infrastructure stratégique, Loi sur le</Title>
 <ChapterNumber>2002, ch. 9, art. 47</ChapterNumber>
-<FlicsAlpha>2002, ch. 9, art. 47</FlicsAlpha>
+<FlicsAlpha>C-10.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="337237f">
 <Title>Fonds relatif aux répercussions du projet gazier Mackenzie, Loi sur le (voir Répercussions du projet gazier Mackenzie, Loi sur le Fonds relatif aux)</Title>
 <ChapterNumber>2013, ch. 40, art. 282</ChapterNumber>
-<FlicsAlpha>2013, ch. 40, art. 282</FlicsAlpha>
+<FlicsAlpha>M-0.15</FlicsAlpha>
 </Statute>
 <Statute statuteid="418656f">
 <Title>Fonds renouvelables, Loi sur les</Title>
@@ -2694,12 +2694,12 @@
 <Statute statuteid="215321f">
 <Title>Foyers familiaux situés dans les réserves et les droits ou intérêts matrimoniaux, Loi sur les</Title>
 <ChapterNumber>2013, ch. 20</ChapterNumber>
-<FlicsAlpha>2013, ch. 20</FlicsAlpha>
+<FlicsAlpha>F-1.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="434816f">
 <Title>Frais de service, Loi sur les</Title>
 <ChapterNumber>2017, ch. 20, art. 451</ChapterNumber>
-<FlicsAlpha>2017, ch. 20, art. 451</FlicsAlpha>
+<FlicsAlpha>S-8.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Frontières provinciales :</Title>
@@ -2711,7 +2711,7 @@
 <Statute statuteid="265504f">
 <Title>Garanties internationales portant sur des matériels d’équipement mobiles (matériels d’équipement aéronautiques), Loi sur les</Title>
 <ChapterNumber>2005, ch. 3</ChapterNumber>
-<FlicsAlpha>2005, ch. 3</FlicsAlpha>
+<FlicsAlpha>I-19.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="410927f">
 <Title>Gendarmerie royale du Canada, Loi sur la</Title>
@@ -2721,7 +2721,7 @@
 <Statute statuteid="2768f">
 <Title>Généalogie des animaux, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 8 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 8 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>A-11.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Genève, Loi sur les conventions de</Title>
@@ -2736,17 +2736,17 @@
 <Statute statuteid="337295f">
 <Title>Gestion des ressources de la vallée du Mackenzie, Loi sur la</Title>
 <ChapterNumber>1998, ch. 25</ChapterNumber>
-<FlicsAlpha>1998, ch. 25</FlicsAlpha>
+<FlicsAlpha>M-0.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="208928f">
 <Title>Gestion des urgences, Loi sur la</Title>
 <ChapterNumber>2007, ch. 15</ChapterNumber>
-<FlicsAlpha>2007, ch. 15</FlicsAlpha>
+<FlicsAlpha>E-4.56</FlicsAlpha>
 </Statute>
 <Statute statuteid="221814f">
 <Title>Gestion du pétrole et du gaz et des fonds des Premières Nations, Loi sur la</Title>
 <ChapterNumber>2005, ch. 48</ChapterNumber>
-<FlicsAlpha>2005, ch. 48</FlicsAlpha>
+<FlicsAlpha>F-11.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="219103f">
 <Title>Gestion financière des premières nations, Loi sur la</Title>
@@ -2761,7 +2761,7 @@
 <Statute statuteid="329791f">
 <Title>Gouvernement du territoire provisoire de Kanesatake, Loi sur le</Title>
 <ChapterNumber>2001, ch. 8</ChapterNumber>
-<FlicsAlpha>2001, ch. 8</FlicsAlpha>
+<FlicsAlpha>K-0.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="246138f">
 <Title>Gouverneur général, Loi sur le</Title>
@@ -2848,7 +2848,7 @@
 <Statute statuteid="246254f">
 <Title>Halifax, Loi sur la prise en charge des prestations de la Commission de secours d’</Title>
 <ChapterNumber>1974-75-76, ch. 88</ChapterNumber>
-<FlicsAlpha>1974-75-76, ch. 88</FlicsAlpha>
+<FlicsAlpha>H-0.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Harmonisation du droit fédéral avec le droit civil, Loi d’</Title>
@@ -2858,12 +2858,12 @@
 <Statute statuteid="248750f">
 <Title>Hudson Bay Mining and Smelting Co., Limited, Loi concernant l’</Title>
 <ChapterNumber>1947, ch. 62</ChapterNumber>
-<FlicsAlpha>1947, ch. 62</FlicsAlpha>
+<FlicsAlpha>H-5.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="162078f">
 <Title>Hydrocarbures, Loi fédérale sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 36 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 36 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>C-8.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="355322f">
 <Title>Hymne national, Loi sur l’</Title>
@@ -2880,7 +2880,7 @@
 <Statute statuteid="169152f">
 <Title>Identification par les empreintes génétiques, Loi sur l’</Title>
 <ChapterNumber>1998, ch. 37</ChapterNumber>
-<FlicsAlpha>1998, ch. 37</FlicsAlpha>
+<FlicsAlpha>D-3.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Île-du-Prince-Édouard (prolongement du chemin de fer)</Title>
@@ -2900,7 +2900,7 @@
 <Statute statuteid="234392f">
 <Title>Immeubles fédéraux et les biens réels fédéraux, Loi sur les</Title>
 <ChapterNumber>1991, ch. 50</ChapterNumber>
-<FlicsAlpha>1991, ch. 50</FlicsAlpha>
+<FlicsAlpha>F-8.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Immeubles fédéraux, Loi sur les</Title>
@@ -2915,12 +2915,12 @@
 <Statute statuteid="267378f">
 <Title>Immigration et la protection des réfugiés, Loi sur l’</Title>
 <ChapterNumber>2001, ch. 27</ChapterNumber>
-<FlicsAlpha>2001, ch. 27</FlicsAlpha>
+<FlicsAlpha>I-2.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="23019f">
 <Title>Immunité de la Banque des règlements internationaux, Loi sur l’</Title>
 <ChapterNumber>2007, ch. 35, art. 140</ChapterNumber>
-<FlicsAlpha>2007, ch. 35, art. 140</FlicsAlpha>
+<FlicsAlpha>B-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="429633f">
 <Title>Immunité des États, Loi sur l’</Title>
@@ -2935,7 +2935,7 @@
 <Statute statuteid="1462537f">
 <Title>Impôt minimum mondial, Loi sur l’</Title>
 <ChapterNumber>2024, ch. 17, art. 81</ChapterNumber>
-<FlicsAlpha>2024, ch. 17, art. 81</FlicsAlpha>
+<FlicsAlpha>G-3.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Impôt sur le revenu, Loi de 1999 modifiant l’</Title>
@@ -2955,7 +2955,7 @@
 <Statute statuteid="272932f">
 <Title>Impôt sur le revenu, Loi de l’</Title>
 <ChapterNumber>L.R. (1985), ch. 1 (5e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 1 (5e suppl.)</FlicsAlpha>
+<FlicsAlpha>I-3.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="272932f">
 <Title>Impôt sur le revenu, Loi de l’</Title>
@@ -2980,7 +2980,7 @@
 <Statute statuteid="">
 <Title>Impôt sur le revenu, Règles concernant l’application de</Title>
 <ChapterNumber>L.R. (1985), ch. 2 (5e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 2 (5e suppl.)</FlicsAlpha>
+<FlicsAlpha>I-3.31</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Impôt sur les biens transmis par décès, Loi de l’</Title>
@@ -3000,12 +3000,12 @@
 <Statute statuteid="56183f">
 <Title>Indemnisation au Canada en matière d’expositions itinérantes</Title>
 <ChapterNumber>1999, ch. 29</ChapterNumber>
-<FlicsAlpha>1999, ch. 29</FlicsAlpha>
+<FlicsAlpha>C-10.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="7214f">
 <Title>Indemnisation de l’industrie aérienne, Loi sur l’</Title>
 <ChapterNumber>2014, ch. 29, art. 2</ChapterNumber>
-<FlicsAlpha>2014, ch. 29, art. 2</FlicsAlpha>
+<FlicsAlpha>A-18.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="245599f">
 <Title>Indemnisation des agents de l’État, Loi sur l’</Title>
@@ -3025,7 +3025,7 @@
 <Statute statuteid="325321f">
 <Title>Indemnisation des militaires ayant subi des blessures, Loi d’</Title>
 <ChapterNumber>2003, ch. 14</ChapterNumber>
-<FlicsAlpha>2003, ch. 14</FlicsAlpha>
+<FlicsAlpha>I-9.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="382028f">
 <Title>Indemnisation du dommage causé par des pesticides, Loi sur l’</Title>
@@ -3035,12 +3035,12 @@
 <Statute statuteid="217314f">
 <Title>Indemnité aux déposants de certaines institutions financières</Title>
 <ChapterNumber>1985, ch. 51</ChapterNumber>
-<FlicsAlpha>1985, ch. 51</FlicsAlpha>
+<FlicsAlpha>F-11.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="455418f">
 <Title>Indemnités de service de guerre, Loi sur les</Title>
 <ChapterNumber>S.R.C. 1970, ch. W-4</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. W-4</FlicsAlpha>
+<FlicsAlpha>W-2.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Indiens (Établissements des soldats)</Title>
@@ -3050,7 +3050,7 @@
 <Statute statuteid="323373f">
 <Title>Indiens, Loi sur la modification et le remplacement de la Loi sur les</Title>
 <ChapterNumber>2014, ch. 38</ChapterNumber>
-<FlicsAlpha>2014, ch. 38</FlicsAlpha>
+<FlicsAlpha>I-5.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="323416f">
 <Title>Indiens, Loi sur les</Title>
@@ -3075,17 +3075,17 @@
 <Statute statuteid="">
 <Title>Institutions financières et modifiant le système d’assurance-dépôt, Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 18 (3e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 18 (3e suppl.)</FlicsAlpha>
+<FlicsAlpha>F-11.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="69613f">
 <Title>Instituts de recherche en santé du Canada, Loi sur les</Title>
 <ChapterNumber>2000, ch. 6</ChapterNumber>
-<FlicsAlpha>2000, ch. 6</FlicsAlpha>
+<FlicsAlpha>C-18.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="1134946f">
 <Title>Instrument multilatéral relatif aux conventions fiscales, Loi sur l’</Title>
 <ChapterNumber>2019, ch. 12</ChapterNumber>
-<FlicsAlpha>2019, ch. 12</FlicsAlpha>
+<FlicsAlpha>M-12.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Intercolonial (voir Prolongement du chemin de fer Intercolonial jusqu’à Montréal)</Title>
@@ -3140,7 +3140,7 @@
 <Statute statuteid="271570f">
 <Title>Investissement Canada, Loi sur</Title>
 <ChapterNumber>L.R. (1985), ch. 28 (1er suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 28 (1er suppl.)</FlicsAlpha>
+<FlicsAlpha>I-21.8</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="J">
@@ -3152,132 +3152,132 @@
 <Statute statuteid="248721f">
 <Title>Jour commémoratif de l’Holocauste, Loi sur le</Title>
 <ChapterNumber>2003, ch. 24</ChapterNumber>
-<FlicsAlpha>2003, ch. 24</FlicsAlpha>
+<FlicsAlpha>H-5.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="450868f">
 <Title>Jour commémoratif de la famine et du génocide ukrainiens (« l’Holodomor »), Loi sur le</Title>
 <ChapterNumber>2008, ch. 19</ChapterNumber>
-<FlicsAlpha>2008, ch. 19</FlicsAlpha>
+<FlicsAlpha>U-0.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="454177f">
 <Title>Jour de compassion pour les travailleurs, Loi sur le</Title>
 <ChapterNumber>1991, ch. 15</ChapterNumber>
-<FlicsAlpha>1991, ch. 15</FlicsAlpha>
+<FlicsAlpha>W-11.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="452836f">
 <Title>Jour de la bataille de Vimy, Loi sur le</Title>
 <ChapterNumber>2003, ch. 6</ChapterNumber>
-<FlicsAlpha>2003, ch. 6</FlicsAlpha>
+<FlicsAlpha>V-1.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1439147f">
 <Title>Jour de la pandémie, Loi sur le</Title>
 <ChapterNumber>2024, ch. 7</ChapterNumber>
-<FlicsAlpha>2024, ch. 7</FlicsAlpha>
+<FlicsAlpha>P-0.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1387215f">
 <Title>Journée canadienne de l’alimentation, Loi sur la</Title>
 <ChapterNumber>2023, ch. 10</ChapterNumber>
-<FlicsAlpha>2023, ch. 10</FlicsAlpha>
+<FlicsAlpha>F-27.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="78579f">
 <Title>Journée de l’enfant, Loi sur la</Title>
 <ChapterNumber>1993, ch. 18</ChapterNumber>
-<FlicsAlpha>1993, ch. 18</FlicsAlpha>
+<FlicsAlpha>C-27.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="350303f">
 <Title>Journée de la fête nationale des Acadiens et des Acadiennes, Loi sur la</Title>
 <ChapterNumber>2003, ch. 11</ChapterNumber>
-<FlicsAlpha>2003, ch. 11</FlicsAlpha>
+<FlicsAlpha>N-1.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Journée des anciens combattants de la guerre de Corée</Title>
 <ChapterNumber>2013, ch. 17 </ChapterNumber>
-<FlicsAlpha>2013, ch. 17 </FlicsAlpha>
+<FlicsAlpha>K-6.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="346986f">
 <Title>Journée des anciens combattants de la marine marchande, Loi sur la</Title>
 <ChapterNumber>2003, ch. 17</ChapterNumber>
-<FlicsAlpha>2003, ch. 17</FlicsAlpha>
+<FlicsAlpha>M-5.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="386013f">
 <Title>Journée du pape Jean-Paul II, Loi sur la</Title>
 <ChapterNumber>2014, ch. 41</ChapterNumber>
-<FlicsAlpha>2014, ch. 41</FlicsAlpha>
+<FlicsAlpha>P-15.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="328202f">
 <Title>Journée du Parcours vers la liberté, Loi sur la</Title>
 <ChapterNumber>2015, ch. 14</ChapterNumber>
-<FlicsAlpha>2015, ch. 14</FlicsAlpha>
+<FlicsAlpha>J-0.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="350439f">
 <Title>Journée du patrimoine national en matière de chasse, de piégeage et de pêche, Loi sur la</Title>
 <ChapterNumber>2014, ch. 26</ChapterNumber>
-<FlicsAlpha>2014, ch. 26</FlicsAlpha>
+<FlicsAlpha>N-11.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1386689f">
 <Title>Journée internationale de la langue maternelle, Loi instituant la</Title>
 <ChapterNumber>2023, ch. 5</ChapterNumber>
-<FlicsAlpha>2023, ch. 5</FlicsAlpha>
+<FlicsAlpha>I-19.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="400718f">
 <Title>Journée lavande, Loi sur la</Title>
 <ChapterNumber>2012, ch. 13</ChapterNumber>
-<FlicsAlpha>2012, ch. 13</FlicsAlpha>
+<FlicsAlpha>P-38.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="336997f">
 <Title>Journée Lincoln Alexander, Loi sur la</Title>
 <ChapterNumber>2014, ch. 30</ChapterNumber>
-<FlicsAlpha>2014, ch. 30</FlicsAlpha>
+<FlicsAlpha>L-8.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="454202f">
 <Title>Journée mondiale de sensibilisation à l’autisme, Loi sur la</Title>
 <ChapterNumber>2012, ch. 21</ChapterNumber>
-<FlicsAlpha>2012, ch. 21</FlicsAlpha>
+<FlicsAlpha>W-11.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="365242f">
 <Title>Journée nationale de commémoration, Loi sur une</Title>
 <ChapterNumber>1991, ch. 36</ChapterNumber>
-<FlicsAlpha>1991, ch. 36</FlicsAlpha>
+<FlicsAlpha>N-4.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="1372304f">
 <Title>Journée nationale de la jupe à rubans, Loi sur la</Title>
 <ChapterNumber>2022, ch. 16</ChapterNumber>
-<FlicsAlpha>2022, ch. 16</FlicsAlpha>
+<FlicsAlpha>N-16.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="354569f">
 <Title>Journée nationale de la philanthropie, Loi sur la</Title>
 <ChapterNumber>2012, ch. 23</ChapterNumber>
-<FlicsAlpha>2012, ch. 23</FlicsAlpha>
+<FlicsAlpha>N-14.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="373687f">
 <Title>Journée nationale de la santé et de la condition physique, Loi sur la</Title>
 <ChapterNumber>2014, ch. 34</ChapterNumber>
-<FlicsAlpha>2014, ch. 34</FlicsAlpha>
+<FlicsAlpha>N-9.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="355125f">
 <Title>Journée nationale de la sensibilisation à la drépanocytose, Loi sur la</Title>
 <ChapterNumber>2017, ch. 24</ChapterNumber>
-<FlicsAlpha>2017, ch. 24</FlicsAlpha>
+<FlicsAlpha>N-16.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="354542f">
 <Title>Journée nationale des Gardiens de la paix (Casques bleus), Loi sur la</Title>
 <ChapterNumber>2008, ch. 27</ChapterNumber>
-<FlicsAlpha>2008, ch. 27</FlicsAlpha>
+<FlicsAlpha>N-14.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="354837f">
 <Title>Journée nationale des produits du phoque, Loi sur la</Title>
 <ChapterNumber>2017, ch. 5</ChapterNumber>
-<FlicsAlpha>2017, ch. 5</FlicsAlpha>
+<FlicsAlpha>N-16.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="370732f">
 <Title>Journée nationale du violon traditionnel, Loi sur la</Title>
 <ChapterNumber>2015, ch. 6</ChapterNumber>
-<FlicsAlpha>2015, ch. 6</FlicsAlpha>
+<FlicsAlpha>N-7.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="421209f">
 <Title>Journée Sir John A. Macdonald et la Journée Sir Wilfrid Laurier, Loi sur la</Title>
 <ChapterNumber>2002, ch. 2</ChapterNumber>
-<FlicsAlpha>2002, ch. 2</FlicsAlpha>
+<FlicsAlpha>S-10.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="250584f">
 <Title>Jours de fête légale, Loi instituant des</Title>
@@ -3302,12 +3302,12 @@
 <Statute statuteid="329676f">
 <Title>Justice pour les victimes d’actes de terrorisme, Loi sur la</Title>
 <ChapterNumber>2012, ch. 1, art. 2</ChapterNumber>
-<FlicsAlpha>2012, ch. 1, art. 2</FlicsAlpha>
+<FlicsAlpha>J-2.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="329516f">
 <Title>Justice pour les victimes de dirigeants étrangers corrompus (loi de Sergeï Magnitsky), Loi sur la</Title>
 <ChapterNumber>2017, ch. 21</ChapterNumber>
-<FlicsAlpha>2017, ch. 21</FlicsAlpha>
+<FlicsAlpha>J-2.3</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="K">
@@ -3336,12 +3336,12 @@
 <Statute statuteid="1137532f">
 <Title>Langues autochtones, Loi sur les</Title>
 <ChapterNumber>2019, ch. 23 </ChapterNumber>
-<FlicsAlpha>2019, ch. 23 </FlicsAlpha>
+<FlicsAlpha>I-7.85</FlicsAlpha>
 </Statute>
 <Statute statuteid="374919f">
 <Title>Langues officielles, Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 31 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 31 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>O-3.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Législation pénale, Loi de 1994 modifiant la</Title>
@@ -3366,7 +3366,7 @@
 <Statute statuteid="167244f">
 <Title>Lettres et billets de dépôt, Loi sur les</Title>
 <ChapterNumber>1998, ch. 13</ChapterNumber>
-<FlicsAlpha>1998, ch. 13</FlicsAlpha>
+<FlicsAlpha>D-1.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="417849f">
 <Title>Levés et l’inventaire des ressources naturelles, Loi sur les</Title>
@@ -3376,12 +3376,12 @@
 <Statute statuteid="344486f">
 <Title>Libre choix des producteurs de grains en matière de commercialisation, Loi sur le</Title>
 <ChapterNumber>2011, ch. 25</ChapterNumber>
-<FlicsAlpha>2011, ch. 25</FlicsAlpha>
+<FlicsAlpha>M-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1521467f">
 <Title>Libre-échange et la mobilité de la main-d’œuvre au Canada, Loi sur le</Title>
 <ChapterNumber>2025, ch. 2, art. 2</ChapterNumber>
-<FlicsAlpha>2025, ch. 2, art. 2</FlicsAlpha>
+<FlicsAlpha>F-31.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="197656f">
 <Title>Licences d’exportation et d’importation, Loi sur les</Title>
@@ -3411,12 +3411,12 @@
 <Statute statuteid="330650f">
 <Title>Lobbying, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 44 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 44 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>L-12.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="4831f">
 <Title>Loi antiterroriste</Title>
 <ChapterNumber>2001, ch. 41</ChapterNumber>
-<FlicsAlpha>2001, ch. 41</FlicsAlpha>
+<FlicsAlpha>A-11.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi budgétaire de 1992 (mesures fiscales)</Title>
@@ -3461,7 +3461,7 @@
 <Statute statuteid="90421f">
 <Title>Loi concernant les modifications constitutionnelles (veto)</Title>
 <ChapterNumber>1996, ch. 1</ChapterNumber>
-<FlicsAlpha>1996, ch. 1</FlicsAlpha>
+<FlicsAlpha>C-36.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi constitutionelle de 1867 (représentation électorale), Loi modifiant la (L.C. 2022, ch. 6</Title>
@@ -3491,7 +3491,7 @@
 <Statute statuteid="464618f">
 <Title>Loi corrective de 1991</Title>
 <ChapterNumber>1992, ch. 1</ChapterNumber>
-<FlicsAlpha>1992, ch. 1</FlicsAlpha>
+<FlicsAlpha>Z-0.91</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi corrective de 1993</Title>
@@ -3596,12 +3596,12 @@
 <Statute statuteid="198217f">
 <Title>Loi électorale du Canada</Title>
 <ChapterNumber>2000, ch. 9</ChapterNumber>
-<FlicsAlpha>2000, ch. 9</FlicsAlpha>
+<FlicsAlpha>E-2.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="232166f">
 <Title>Loi fédérale sur la responsabilité voir Responsabilité, Loi fédérale sur la</Title>
 <ChapterNumber>2006, ch. 9</ChapterNumber>
-<FlicsAlpha>2006, ch. 9</FlicsAlpha>
+<FlicsAlpha>F-5.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi fédérale sur les hydrocarbures, voir Hydrocarbures, Loi fédérale sur les</Title>
@@ -3611,7 +3611,7 @@
 <Statute statuteid="145019f">
 <Title>Loi maritime du Canada</Title>
 <ChapterNumber>1998, ch. 10</ChapterNumber>
-<FlicsAlpha>1998, ch. 10</FlicsAlpha>
+<FlicsAlpha>C-6.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi médicale du Canada</Title>
@@ -3646,7 +3646,7 @@
 <Statute statuteid="415902f">
 <Title>Loi référendaire</Title>
 <ChapterNumber>1992, ch. 30</ChapterNumber>
-<FlicsAlpha>1992, ch. 30</FlicsAlpha>
+<FlicsAlpha>R-4.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi sur l’organisation du gouvernement (organismes fédéraux) voir Organisation du gouvernement...</Title>
@@ -3656,7 +3656,7 @@
 <Statute statuteid="1555254f">
 <Title>Loi sur les cryptomonnaies stables</Title>
 <ChapterNumber>2026, ch. 3, art. 600</ChapterNumber>
-<FlicsAlpha>2026, ch. 3, art. 600</FlicsAlpha>
+<FlicsAlpha>S-15.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Loi visant à rendre la vie plus abordable pour les Canadiens</Title>
@@ -3666,7 +3666,7 @@
 <Statute statuteid="417758f">
 <Title>Lois révisées du Canada (1985), Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 40 (3e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 40 (3e suppl.)</FlicsAlpha>
+<FlicsAlpha>R-7.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Lutte contre l’ingérence étrangère, Loi sur la</Title>
@@ -3676,7 +3676,7 @@
 <Statute statuteid="1386996f">
 <Title>Lutte contre le travail forcé et le travail des enfants dans les chaines d’approvisionnement, Loi sur la</Title>
 <ChapterNumber>L.R. 2023, ch. 9 </ChapterNumber>
-<FlicsAlpha>L.R. 2023, ch. 9 </FlicsAlpha>
+<FlicsAlpha>F-10.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Lutte contre les crimes violents, Loi sur la</Title>
@@ -3693,7 +3693,7 @@
 <Statute statuteid="">
 <Title>Maison Laurier, Loi sur la</Title>
 <ChapterNumber>S.R.C. 1952, ch. 163</ChapterNumber>
-<FlicsAlpha>S.R.C. 1952, ch. 163</FlicsAlpha>
+<FlicsAlpha>L-6.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1574364f">
 <Title>Maisons Canada, Loi sur</Title>
@@ -3703,7 +3703,7 @@
 <Statute statuteid="232754f">
 <Title>Maladie de Lyme, Loi sur le cadre fédéral relatif à la</Title>
 <ChapterNumber>2014, ch. 37</ChapterNumber>
-<FlicsAlpha>2014, ch. 37</FlicsAlpha>
+<FlicsAlpha>F-7.35</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Mammifères marins (permis d’observation pour la pêche du phoque), Loi concernant le Règlement sur les</Title>
@@ -3723,37 +3723,37 @@
 <Statute statuteid="387278f">
 <Title>Manutention des grains à Prince Rupert, Loi sur la</Title>
 <ChapterNumber>1988, ch. 1</ChapterNumber>
-<FlicsAlpha>1988, ch. 1</FlicsAlpha>
+<FlicsAlpha>P-19.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="437955f">
 <Title>Manutention des grains à Thunder Bay, Loi sur la</Title>
 <ChapterNumber>1991, ch. 31</ChapterNumber>
-<FlicsAlpha>1991, ch. 31</FlicsAlpha>
+<FlicsAlpha>T-10.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="32667f">
 <Title>Manutention des grains en Colombie-Britannique, Loi sur la</Title>
 <ChapterNumber>1991, ch. 25</ChapterNumber>
-<FlicsAlpha>1991, ch. 25</FlicsAlpha>
+<FlicsAlpha>B-8.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="346714f">
 <Title>Mariage (degrés prohibés), Loi sur le</Title>
 <ChapterNumber>1990, ch. 46</ChapterNumber>
-<FlicsAlpha>1990, ch. 46</FlicsAlpha>
+<FlicsAlpha>M-2.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="83427f">
 <Title>Mariage civil, Loi sur le</Title>
 <ChapterNumber>2005, ch. 33</ChapterNumber>
-<FlicsAlpha>2005, ch. 33</FlicsAlpha>
+<FlicsAlpha>C-31.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="340166f">
 <Title>Marine Atlantique S.C.C., Loi autorisant l’acquisition de</Title>
 <ChapterNumber>1986, ch. 36</ChapterNumber>
-<FlicsAlpha>1986, ch. 36</FlicsAlpha>
+<FlicsAlpha>M-0.58</FlicsAlpha>
 </Statute>
 <Statute statuteid="49597f">
 <Title>Marine marchande du Canada, Loi de 2001 sur la</Title>
 <ChapterNumber>2001, ch. 26</ChapterNumber>
-<FlicsAlpha>2001, ch. 26</FlicsAlpha>
+<FlicsAlpha>C-10.15</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Marine marchande du Canada, Loi sur la</Title>
@@ -3768,7 +3768,7 @@
 <Statute statuteid="378040f">
 <Title>Marques olympiques et paralympiques, Loi sur les</Title>
 <ChapterNumber>2007, ch. 25</ChapterNumber>
-<FlicsAlpha>2007, ch. 25</FlicsAlpha>
+<FlicsAlpha>O-9.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Meaford, Havre de (1866, ch. 78)</Title>
@@ -3778,22 +3778,22 @@
 <Statute statuteid="71978f">
 <Title>Médaille canadienne du maintien de la paix, Loi sur la</Title>
 <ChapterNumber>1997, ch. 31</ChapterNumber>
-<FlicsAlpha>1997, ch. 31</FlicsAlpha>
+<FlicsAlpha>C-21.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="226813f">
 <Title>Médiation en matière d’endettement agricole, Loi sur la</Title>
 <ChapterNumber>1997, ch. 21</ChapterNumber>
-<FlicsAlpha>1997, ch. 21</FlicsAlpha>
+<FlicsAlpha>F-2.27</FlicsAlpha>
 </Statute>
 <Statute statuteid="213370f">
 <Title>Mesures d’aide liées au coût de l’énergie, Loi sur les</Title>
 <ChapterNumber>2005, ch. 49</ChapterNumber>
-<FlicsAlpha>2005, ch. 49</FlicsAlpha>
+<FlicsAlpha>E-6.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="208414f">
 <Title>Mesures d’urgence, Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 22 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 22 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>E-4.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1571224f">
 <Title>Mesures de réforme concernant la mise en liberté sous caution et la détermination de la peine, Loi sur des</Title>
@@ -3818,12 +3818,12 @@
 <Statute statuteid="207134f">
 <Title>Mesures de transparence dans le secteur extractif, Loi sur les</Title>
 <ChapterNumber>2014, ch. 39, art. 376</ChapterNumber>
-<FlicsAlpha>2014, ch. 39, art. 376</FlicsAlpha>
+<FlicsAlpha>E-22.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="423831f">
 <Title>Mesures économiques spéciales, Loi sur les</Title>
 <ChapterNumber>1992, ch. 17</ChapterNumber>
-<FlicsAlpha>1992, ch. 17</FlicsAlpha>
+<FlicsAlpha>S-14.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Mesures en réponse à la COVID-19, Loi sur des</Title>
@@ -3843,7 +3843,7 @@
 <Statute statuteid="4481f">
 <Title>Mines antipersonnel, Loi de mise en oeuvre de la Convention sur les</Title>
 <ChapterNumber>1997, ch. 33</ChapterNumber>
-<FlicsAlpha>1997, ch. 33</FlicsAlpha>
+<FlicsAlpha>A-11.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Mingan, Loi sur le parc national de l’archipel de voir Parc national de l’archipel Mingan, Loi sur le</Title>
@@ -3878,12 +3878,12 @@
 <Statute statuteid="325088f">
 <Title>Ministère de l’Industrie, Loi sur le</Title>
 <ChapterNumber>1995, ch. 1</ChapterNumber>
-<FlicsAlpha>1995, ch. 1</FlicsAlpha>
+<FlicsAlpha>I-9.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="78867f">
 <Title>Ministère de la Citoyenneté et de l’Immigration, Loi sur le</Title>
 <ChapterNumber>1994, ch. 31</ChapterNumber>
-<FlicsAlpha>1994, ch. 31</FlicsAlpha>
+<FlicsAlpha>C-29.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="329734f">
 <Title>Ministère de la Justice, Loi sur le</Title>
@@ -3893,17 +3893,17 @@
 <Statute statuteid="246831f">
 <Title>Ministère de la Santé, Loi sur le</Title>
 <ChapterNumber>1996, ch. 8</ChapterNumber>
-<FlicsAlpha>1996, ch. 8</FlicsAlpha>
+<FlicsAlpha>H-3.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="391983f">
 <Title>Ministère de la Sécurité publique et de la Protection civile, Loi sur le</Title>
 <ChapterNumber>2005, ch. 10</ChapterNumber>
-<FlicsAlpha>2005, ch. 10</FlicsAlpha>
+<FlicsAlpha>P-31.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="228023f">
 <Title>Ministère des Affaires étrangères, du Commerce et du Développement, Loi sur le</Title>
 <ChapterNumber>2013, ch. 33, art. 174</ChapterNumber>
-<FlicsAlpha>2013, ch. 33, art. 174</FlicsAlpha>
+<FlicsAlpha>F-27.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ministère des Affaires extérieures, Loi sur le, voir Ministère des Affaires étrangères et du Commerce international, Loi sur le</Title>
@@ -3918,7 +3918,7 @@
 <Statute statuteid="454072f">
 <Title>Ministère des Femmes et de l’Égalité des genres, Loi sur le</Title>
 <ChapterNumber>2018, ch. 27, art. 661</ChapterNumber>
-<FlicsAlpha>2018, ch. 27, art. 661</FlicsAlpha>
+<FlicsAlpha>W-11.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ministère des Pêches et Océans, Loi sur le</Title>
@@ -3928,7 +3928,7 @@
 <Statute statuteid="1155686f">
 <Title>Ministère des Relations Couronne-Autochtones et des Affaires du Nord, Loi sur le</Title>
 <ChapterNumber>2019, ch. 29, art. 337</ChapterNumber>
-<FlicsAlpha>2019, ch. 29, art. 337</FlicsAlpha>
+<FlicsAlpha>C-49.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ministère des Ressources humaines et du Développement des compétences, Loi sur levoir Ministère de l’Emploi et du Développement social, Loi sur le(Department of Human Resources and Skills Development Act)</Title>
@@ -3938,12 +3938,12 @@
 <Statute statuteid="355349f">
 <Title>Ministère des Ressources naturelles, Loi sur le</Title>
 <ChapterNumber>1994, ch. 41</ChapterNumber>
-<FlicsAlpha>1994, ch. 41</FlicsAlpha>
+<FlicsAlpha>N-20.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1155600f">
 <Title>Ministère des Services aux Autochtones, Loi sur le</Title>
 <ChapterNumber>2019, ch. 29, art. 336</ChapterNumber>
-<FlicsAlpha>2019, ch. 29, art. 336</FlicsAlpha>
+<FlicsAlpha>I-7.88</FlicsAlpha>
 </Statute>
 <Statute statuteid="441385f">
 <Title>Ministère des Transports, Loi sur le</Title>
@@ -3953,17 +3953,17 @@
 <Statute statuteid="400455f">
 <Title>Ministère des Travaux publics et des Services gouvernementaux, Loi sur le</Title>
 <ChapterNumber>1996, ch. 16</ChapterNumber>
-<FlicsAlpha>1996, ch. 16</FlicsAlpha>
+<FlicsAlpha>P-38.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1466160f">
 <Title>Ministère du Logement, de l’Infrastructure et des Collectivités, Loi sur le</Title>
 <ChapterNumber>2024, ch. 15, art. 323</ChapterNumber>
-<FlicsAlpha>2024, ch. 15, art. 323</FlicsAlpha>
+<FlicsAlpha>D-1.59</FlicsAlpha>
 </Statute>
 <Statute statuteid="68063f">
 <Title>Ministère du Patrimoine canadien, Loi sur le</Title>
 <ChapterNumber>1995, ch. 11</ChapterNumber>
-<FlicsAlpha>1995, ch. 11</FlicsAlpha>
+<FlicsAlpha>C-17.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ministères du gouvernement voir</Title>
@@ -3978,27 +3978,27 @@
 <Statute statuteid="339842f">
 <Title>Mise en oeuvre de mesures concernant le règlement de revendications au Manitoba, Loi sur la</Title>
 <ChapterNumber>2000, ch. 33</ChapterNumber>
-<FlicsAlpha>2000, ch. 33</FlicsAlpha>
+<FlicsAlpha>M-0.53</FlicsAlpha>
 </Statute>
 <Statute statuteid="409357f">
 <Title>Mise en quarantaine, Loi sur la</Title>
 <ChapterNumber>2005, ch. 20</ChapterNumber>
-<FlicsAlpha>2005, ch. 20</FlicsAlpha>
+<FlicsAlpha>Q-1.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="229079f">
 <Title>Missions étrangères et les organisations internationales, Loi sur les</Title>
 <ChapterNumber>1991, ch. 41</ChapterNumber>
-<FlicsAlpha>1991, ch. 41</FlicsAlpha>
+<FlicsAlpha>F-29.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="349656f">
 <Title>Modernisation de certains régimes d’avantages et d’obligations, Loi sur la</Title>
 <ChapterNumber>2000, ch. 12</ChapterNumber>
-<FlicsAlpha>2000, ch. 12</FlicsAlpha>
+<FlicsAlpha>M-8.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="397471f">
 <Title>Modernisation de la fonction publique, Loi sur la</Title>
 <ChapterNumber>2003, ch. 22</ChapterNumber>
-<FlicsAlpha>2003, ch. 22</FlicsAlpha>
+<FlicsAlpha>P-33.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Modernisation du droit d’auteur, Loi sur la voir Loi sur le droit d’auteur</Title>
@@ -4018,22 +4018,22 @@
 <Statute statuteid="71356f">
 <Title>Mois du patrimoine juif canadien, Loi sur le</Title>
 <ChapterNumber>2018, ch. 5</ChapterNumber>
-<FlicsAlpha>2018, ch. 5</FlicsAlpha>
+<FlicsAlpha>C-18.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="336100f">
 <Title>Mois du patrimoine latino-américain, Loi sur le</Title>
 <ChapterNumber>2018, ch. 19</ChapterNumber>
-<FlicsAlpha>2018, ch. 19</FlicsAlpha>
+<FlicsAlpha>L-6.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="1393038f">
 <Title>Mois du patrimoine libanais, Loi instituant le</Title>
 <ChapterNumber>2023, ch. 13</ChapterNumber>
-<FlicsAlpha>2023, ch. 13</FlicsAlpha>
+<FlicsAlpha>L-7.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1114457f">
 <Title>Mois du patrimoine sikh, Loi sur le</Title>
 <ChapterNumber>2019, ch. 5</ChapterNumber>
-<FlicsAlpha>2019, ch. 5</FlicsAlpha>
+<FlicsAlpha>S-10.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="418750f">
 <Title>Monnaie royale canadienne, Loi sur la</Title>
@@ -4058,27 +4058,27 @@
 <Statute statuteid="374283f">
 <Title>Montréal, Gardien de port pour le havre de</Title>
 <ChapterNumber>1882, ch. 45</ChapterNumber>
-<FlicsAlpha>1882, ch. 45</FlicsAlpha>
+<FlicsAlpha>O-2.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="71477f">
 <Title>Montréal, Terminus de</Title>
 <ChapterNumber>1929, ch. 12</ChapterNumber>
-<FlicsAlpha>1929, ch. 12</FlicsAlpha>
+<FlicsAlpha>C-19.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="350331f">
 <Title>Monument national de l’Holocauste, Loi sur le</Title>
 <ChapterNumber>2011, ch. 13</ChapterNumber>
-<FlicsAlpha>2011, ch. 13</FlicsAlpha>
+<FlicsAlpha>N-10.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="237889f">
 <Title>Morand, Monsieur le juge Donald Raymond, pension à jouissance</Title>
 <ChapterNumber>1978-79, ch. 8</ChapterNumber>
-<FlicsAlpha>1978-79, ch. 8</FlicsAlpha>
+<FlicsAlpha>G-11.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1137239f">
 <Title>Moratoire relatif aux pétroliers, Loi sur le</Title>
 <ChapterNumber>2019, ch. 26 </ChapterNumber>
-<FlicsAlpha>2019, ch. 26 </FlicsAlpha>
+<FlicsAlpha>O-8.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Mount Royal Tunnel and Terminal Co., Ltd.</Title>
@@ -4088,7 +4088,7 @@
 <Statute statuteid="71383f">
 <Title>Multiculturalisme canadien, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 24 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 24 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>C-18.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Musée canadien de l’immigration au Quai 21, Loi constituant un nouveau</Title>
@@ -4098,7 +4098,7 @@
 <Statute statuteid="345313f">
 <Title>Musées, Loi sur les</Title>
 <ChapterNumber>1990, ch. 3</ChapterNumber>
-<FlicsAlpha>1990, ch. 3</FlicsAlpha>
+<FlicsAlpha>M-13.4</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="N">
@@ -4110,7 +4110,7 @@
 <Statute statuteid="421088f">
 <Title>Nation dakota de Sioux Valley, Loi sur la gouvernance de la</Title>
 <ChapterNumber>2014, ch. 1</ChapterNumber>
-<FlicsAlpha>2014, ch. 1</FlicsAlpha>
+<FlicsAlpha>S-10.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="451251f">
 <Title>Nations Unies, Loi sur les</Title>
@@ -4135,7 +4135,7 @@
 <Statute statuteid="241256f">
 <Title>Non-discrimination génétique, Loi sur la</Title>
 <ChapterNumber>2017, ch. 3</ChapterNumber>
-<FlicsAlpha>2017, ch. 3</FlicsAlpha>
+<FlicsAlpha>G-2.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="349895f">
 <Title>Normes de consommation de carburant des véhicules automobiles, Loi sur les</Title>
@@ -4150,7 +4150,7 @@
 <Statute statuteid="405707f">
 <Title>Normes de prestation de pension, Loi de 1985 sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 32 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 32 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>P-7.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Northern Alberta Railways</Title>
@@ -4170,7 +4170,7 @@
 <Statute statuteid="355684f">
 <Title>Nouveau pont pour le Saint-Laurent, Loi visant le</Title>
 <ChapterNumber>2014, ch. 20, art. 375</ChapterNumber>
-<FlicsAlpha>2014, ch. 20, art. 375</FlicsAlpha>
+<FlicsAlpha>N-22.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Nouvelle Charte des anciens combattants, Loi améliorant la voir Loi sur les mesures de réinsertion et d’indemnisation des militaires et vétérans des Forces canadiennes</Title>
@@ -4180,12 +4180,12 @@
 <Statute statuteid="1401459f">
 <Title>Nouvelles en ligne, Loi sur les</Title>
 <ChapterNumber>2023, ch. 23</ChapterNumber>
-<FlicsAlpha>2023, ch. 23</FlicsAlpha>
+<FlicsAlpha>O-9.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="360819f">
 <Title>Nunavut, Loi sur le</Title>
 <ChapterNumber>1993, ch. 28</ChapterNumber>
-<FlicsAlpha>1993, ch. 28</FlicsAlpha>
+<FlicsAlpha>N-28.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Nunavut, voir Accord sur les revendications territoriales du Nunavut, Loi concernant l’</Title>
@@ -4197,27 +4197,27 @@
 <Statute statuteid="373797f">
 <Title>Océans, Loi sur les</Title>
 <ChapterNumber>1996, ch. 31</ChapterNumber>
-<FlicsAlpha>1996, ch. 31</FlicsAlpha>
+<FlicsAlpha>O-2.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="392855f">
 <Title>Office d’investissement des régimes de pensions du secteur public, Loi sur l’</Title>
 <ChapterNumber>1999, ch. 34</ChapterNumber>
-<FlicsAlpha>1999, ch. 34</FlicsAlpha>
+<FlicsAlpha>P-31.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="161318f">
 <Title>Office d’investissement du régime de pensions du Canada, Loi sur l’</Title>
 <ChapterNumber>1997, ch. 40</ChapterNumber>
-<FlicsAlpha>1997, ch. 40</FlicsAlpha>
+<FlicsAlpha>C-8.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1156042f">
 <Title>Office de surveillance des activités en matière de sécurité nationale et de renseignement, Loi sur l’</Title>
 <ChapterNumber>2019, ch. 13, art. 2</ChapterNumber>
-<FlicsAlpha>2019, ch. 13, art. 2</FlicsAlpha>
+<FlicsAlpha>N-16.62</FlicsAlpha>
 </Statute>
 <Statute statuteid="463583f">
 <Title>Office des droits de surface du Yukon, Loi sur l’</Title>
 <ChapterNumber>1994, ch. 43</ChapterNumber>
-<FlicsAlpha>1994, ch. 43</FlicsAlpha>
+<FlicsAlpha>Y-4.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Offices de commercialisation des produits de ferme, voir Offices des produits agricoles, Loi sur les</Title>
@@ -4232,12 +4232,12 @@
 <Statute statuteid="348648f">
 <Title>Oiseaux migrateurs, Loi de 1994 sur la convention concernant les</Title>
 <ChapterNumber>1994, ch. 22</ChapterNumber>
-<FlicsAlpha>1994, ch. 22</FlicsAlpha>
+<FlicsAlpha>M-7.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="1280977f">
 <Title>Opérations au port de Montréal, Loi de 2021 sur les</Title>
 <ChapterNumber>2021, ch. 6</ChapterNumber>
-<FlicsAlpha>2021, ch. 6</FlicsAlpha>
+<FlicsAlpha>P-15.44</FlicsAlpha>
 </Statute>
 <Statute statuteid="375953f">
 <Title>Opérations pétrolières au Canada, Loi sur les</Title>
@@ -4252,22 +4252,22 @@
 <Statute statuteid="263902f">
 <Title>Opérations transfrontalières intégrées de contrôle d’application de la loi, Loi sur les</Title>
 <ChapterNumber>2012, ch. 19, art. 368</ChapterNumber>
-<FlicsAlpha>2012, ch. 19, art. 368</FlicsAlpha>
+<FlicsAlpha>I-14.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ordonnances et des ententes familiales, Loi d’aide à l’exécution des</Title>
 <ChapterNumber>L.R. (1985), ch. 4 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 4 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>F-1.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="89844f">
 <Title>Ordonnances sur la copropriété, Loi de validation sur les</Title>
 <ChapterNumber>1985, ch. 46</ChapterNumber>
-<FlicsAlpha>1985, ch. 46</FlicsAlpha>
+<FlicsAlpha>C-36.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="231673f">
 <Title>Ordonnances tarifaires sur les fruits et légumes, Loi validant des</Title>
 <ChapterNumber>1988, ch. 5</ChapterNumber>
-<FlicsAlpha>1988, ch. 5</FlicsAlpha>
+<FlicsAlpha>F-31.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="227837f">
 <Title>Organisation des Nations Unies pour l’alimentation et l’agriculture, Loi sur l’</Title>
@@ -4302,12 +4302,12 @@
 <Statute statuteid="153363f">
 <Title>Organisations à but non lucratif, Loi canadienne sur les</Title>
 <ChapterNumber>2009, ch. 23</ChapterNumber>
-<FlicsAlpha>2009, ch. 23</FlicsAlpha>
+<FlicsAlpha>C-7.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="357303f">
 <Title>Ouvrage de franchissement du détroit de Northumberland, Loi sur l’</Title>
 <ChapterNumber>1993, ch. 43</ChapterNumber>
-<FlicsAlpha>1993, ch. 43</FlicsAlpha>
+<FlicsAlpha>N-26.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="270883f">
 <Title>Ouvrages destinés à l’amélioration des cours d’eau internationaux, Loi sur les</Title>
@@ -4319,12 +4319,12 @@
 <Statute statuteid="1155792f">
 <Title>Paiement rapide des travaux de construction, Loi fédérale sur le</Title>
 <ChapterNumber>2019, ch. 29, art. 387</ChapterNumber>
-<FlicsAlpha>2019, ch. 29, art. 387</FlicsAlpha>
+<FlicsAlpha>F-7.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="402420f">
 <Title>Paiements à une fiducie établie en vue de fournir du financement à des provinces et à des territoires pour le développement des collectivités, Loi concernant des</Title>
 <ChapterNumber>2008, ch. 1</ChapterNumber>
-<FlicsAlpha>2008, ch. 1</FlicsAlpha>
+<FlicsAlpha>P-4.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="358854f">
 <Title>Paiements de péréquation compensatoires supplémentaires à la Nouvelle-Écosse et à Terre-Neuve-et-Labrador, Loi sur les</Title>
@@ -4334,12 +4334,12 @@
 <Statute statuteid="431956f">
 <Title>Paiements de péréquation supplémentaires (1982-87), Loi sur les</Title>
 <ChapterNumber>1985, ch. 29</ChapterNumber>
-<FlicsAlpha>1985, ch. 29</FlicsAlpha>
+<FlicsAlpha>S-23.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="457721f">
 <Title>Paiements de transition du grain de l’Ouest, Loi sur les</Title>
 <ChapterNumber>1995, ch. 17, ann. II</ChapterNumber>
-<FlicsAlpha>1995, ch. 17, ann. II</FlicsAlpha>
+<FlicsAlpha>W-7.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Paiements provisoires relatifs au grain des Prairies, Loi sur les</Title>
@@ -4364,7 +4364,7 @@
 <Statute statuteid="329984f">
 <Title>Parc de Kingsmere, Loi sur le</Title>
 <ChapterNumber>S.R.C. 1952, ch. 161</ChapterNumber>
-<FlicsAlpha>S.R.C. 1952, ch. 161</FlicsAlpha>
+<FlicsAlpha>K-0.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Parc international Waterton-Glacier de la paix</Title>
@@ -4379,17 +4379,17 @@
 <Statute statuteid="419756f">
 <Title>Parc marin du Saguenay — Saint-Laurent</Title>
 <ChapterNumber>1997, ch. 37</ChapterNumber>
-<FlicsAlpha>1997, ch. 37</FlicsAlpha>
+<FlicsAlpha>S-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="418122f">
 <Title>Parc urbain national de la Rouge, Loi sur le</Title>
 <ChapterNumber>2015, ch. 10</ChapterNumber>
-<FlicsAlpha>2015, ch. 10</FlicsAlpha>
+<FlicsAlpha>R-8.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="351466f">
 <Title>Parcs nationaux du Canada, Loi sur les</Title>
 <ChapterNumber>2000, ch. 32</ChapterNumber>
-<FlicsAlpha>2000, ch. 32</FlicsAlpha>
+<FlicsAlpha>N-14.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="380537f">
 <Title>Parlement du Canada, Loi sur le</Title>
@@ -4399,22 +4399,22 @@
 <Statute statuteid="404458f">
 <Title>Partage des prestations de retraite, Loi sur le</Title>
 <ChapterNumber>1992, ch. 46, ann. II</ChapterNumber>
-<FlicsAlpha>1992, ch. 46, ann. II</FlicsAlpha>
+<FlicsAlpha>P-6.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="231173f">
 <Title>Partage des revenus miniers de la réserve indienne de Fort Nelson, Loi sur le</Title>
 <ChapterNumber>1980-81-82-83, ch. 38</ChapterNumber>
-<FlicsAlpha>1980-81-82-83, ch. 38</FlicsAlpha>
+<FlicsAlpha>F-31.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="1225f">
 <Title>Participation publique au capital d’Air Canada, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 35 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 35 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>A-10.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="382198f">
 <Title>Participation publique au capital de Petro-Canada, Loi sur la</Title>
 <ChapterNumber>1991, ch. 10</ChapterNumber>
-<FlicsAlpha>1991, ch. 10</FlicsAlpha>
+<FlicsAlpha>P-11.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Parts de prise du Canada, 1950</Title>
@@ -4439,7 +4439,7 @@
 <Statute statuteid="173440f">
 <Title>Pénalités administratives en matière d’environnement, Loi sur les</Title>
 <ChapterNumber>2009, ch. 14, art. 126</ChapterNumber>
-<FlicsAlpha>2009, ch. 14, art. 126</FlicsAlpha>
+<FlicsAlpha>E-12.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="398479f">
 <Title>Pension de la fonction publique, Loi sur la</Title>
@@ -4474,7 +4474,7 @@
 <Statute statuteid="">
 <Title>Pensions du service public, Loi sur la mise au point des</Title>
 <ChapterNumber>S.R.C. 1970, ch. P-33</ChapterNumber>
-<FlicsAlpha>P-33</FlicsAlpha>
+<FlicsAlpha>P-33.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Pensions et allocations de guerre pour les civils, Loi sur les</Title>
@@ -4524,7 +4524,7 @@
 <Statute statuteid="383519f">
 <Title>Pioneer Trust, Loi sur la continuation des paiements de</Title>
 <ChapterNumber>1985, ch. 15</ChapterNumber>
-<FlicsAlpha>1985, ch. 15</FlicsAlpha>
+<FlicsAlpha>P-14.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="357371f">
 <Title>Pipe-line du Nord, Loi sur le</Title>
@@ -4534,17 +4534,17 @@
 <Statute statuteid="169739f">
 <Title>Plan d’action économique de 2013, Loi no 1</Title>
 <ChapterNumber>2013, ch. 33</ChapterNumber>
-<FlicsAlpha>2013, ch. 33</FlicsAlpha>
+<FlicsAlpha>E-0.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="170170f">
 <Title>Plan d’action économique de 2013, Loi no 2</Title>
 <ChapterNumber>2013, ch. 40</ChapterNumber>
-<FlicsAlpha>2013, ch. 40</FlicsAlpha>
+<FlicsAlpha>E-0.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="170879f">
 <Title>Plan d’action économique de 2014, Loi no 1</Title>
 <ChapterNumber>2014, ch. 20</ChapterNumber>
-<FlicsAlpha>2014, ch. 20</FlicsAlpha>
+<FlicsAlpha>E-0.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Plan d’action économique de 2014, Loi no 2</Title>
@@ -4554,7 +4554,7 @@
 <Statute statuteid="171678f">
 <Title>Plan d’action économique de 2015, Loi no 1</Title>
 <ChapterNumber>2015, ch. 36</ChapterNumber>
-<FlicsAlpha>2015, ch. 36</FlicsAlpha>
+<FlicsAlpha>E-0.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="456975f">
 <Title>Poids et mesures, Loi sur les</Title>
@@ -4569,7 +4569,7 @@
 <Statute statuteid="339504f">
 <Title>Point de service principal du gouvernement du Canada en cas de décès, Loi sur le</Title>
 <ChapterNumber>2015, ch. 15</ChapterNumber>
-<FlicsAlpha>2015, ch. 15</FlicsAlpha>
+<FlicsAlpha>M-0.23</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Police du Canada</Title>
@@ -4579,17 +4579,17 @@
 <Statute statuteid="32496f">
 <Title>Pont destiné à favoriser le commerce, Loi concernant un</Title>
 <ChapterNumber>2012, ch. 31, art. 179</ChapterNumber>
-<FlicsAlpha>2012, ch. 31, art. 179</FlicsAlpha>
+<FlicsAlpha>B-8.05</FlicsAlpha>
 </Statute>
 <Statute statuteid="264139f">
 <Title>Ponts et tunnels internationaux, Loi sur les</Title>
 <ChapterNumber>2007, ch. 1</ChapterNumber>
-<FlicsAlpha>2007, ch. 1</FlicsAlpha>
+<FlicsAlpha>I-17.05</FlicsAlpha>
 </Statute>
 <Statute statuteid="248052f">
 <Title>Ponts nécessaires au parachèvement de l’autoroute 30, Loi sur les</Title>
 <ChapterNumber>2005, ch. 37</ChapterNumber>
-<FlicsAlpha>2005, ch. 37</FlicsAlpha>
+<FlicsAlpha>H-3.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ponts :</Title>
@@ -4614,7 +4614,7 @@
 <Statute statuteid="6922f">
 <Title>Pouvoir d’acquisition de la Commission du district fédéral sur certains immeubles, Loi confirmant le</Title>
 <ChapterNumber>1979, ch. 7</ChapterNumber>
-<FlicsAlpha>1979, ch. 7</FlicsAlpha>
+<FlicsAlpha>A-17.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Pouvoir d’emprunt</Title>
@@ -4624,22 +4624,22 @@
 <Statute statuteid="386731f">
 <Title>Précontrôle (2016), Loi sur le</Title>
 <ChapterNumber>2017, ch. 27</ChapterNumber>
-<FlicsAlpha>2017, ch. 27</FlicsAlpha>
+<FlicsAlpha>P-19.32</FlicsAlpha>
 </Statute>
 <Statute statuteid="426942f">
 <Title>Première nation crie de Split Lake relativement à la submersion de terres, Loi concernant la</Title>
 <ChapterNumber>1994, ch. 42</ChapterNumber>
-<FlicsAlpha>1994, ch. 42</FlicsAlpha>
+<FlicsAlpha>S-15.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="355640f">
 <Title>Première nation de Nelson House relativement à la submersion de terres, Loi concernant la</Title>
 <ChapterNumber>1997, ch. 29</ChapterNumber>
-<FlicsAlpha>1997, ch. 29</FlicsAlpha>
+<FlicsAlpha>N-22.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="458925f">
 <Title>Première nation de York Factory relativement à la submersion de terres, Loi concernant la</Title>
 <ChapterNumber>1997, ch. 28</ChapterNumber>
-<FlicsAlpha>1997, ch. 28</FlicsAlpha>
+<FlicsAlpha>Y-0.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="409323f">
 <Title>Première Nation micmaque Qalipu, Loi concernant la</Title>
@@ -4649,17 +4649,17 @@
 <Statute statuteid="218698f">
 <Title>Premières nations, Loi sur les élections au sein de voir Élections au sein de premières nations, Loi sur les</Title>
 <ChapterNumber>2014, ch. 5</ChapterNumber>
-<FlicsAlpha>2014, ch. 5</FlicsAlpha>
+<FlicsAlpha>F-11.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="1231329f">
 <Title>Prestation canadienne d’urgence pour étudiants, Loi sur la</Title>
 <ChapterNumber>2020, ch. 7</ChapterNumber>
-<FlicsAlpha>2020, ch. 7</FlicsAlpha>
+<FlicsAlpha>C-3.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="1227604f">
 <Title>Prestation canadienne d’urgence, Loi sur la</Title>
 <ChapterNumber>2020, ch. 5, art. 8</ChapterNumber>
-<FlicsAlpha>2020, ch. 5, art. 8</FlicsAlpha>
+<FlicsAlpha>C-3.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="1400416f">
 <Title>Prestation canadienne pour les personnes handicapées, Loi sur la</Title>
@@ -4669,7 +4669,7 @@
 <Statute statuteid="1323558f">
 <Title>Prestation canadienne pour les travailleurs en cas de confinement, Loi sur la</Title>
 <ChapterNumber>2021, ch. 26, art. 5</ChapterNumber>
-<FlicsAlpha>2021, ch. 26, art. 5</FlicsAlpha>
+<FlicsAlpha>C-11.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="1368456f">
 <Title>Prestation dentaire, Loi sur la</Title>
@@ -4684,12 +4684,12 @@
 <Statute statuteid="451291f">
 <Title>Prestation universelle pour la garde d’enfants, Loi sur la</Title>
 <ChapterNumber>2006, ch. 4, art. 168</ChapterNumber>
-<FlicsAlpha>2006, ch. 4, art. 168</FlicsAlpha>
+<FlicsAlpha>U-3.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1248545f">
 <Title>Prestations canadiennes de relance économique, Loi sur les</Title>
 <ChapterNumber>2020, ch. 12, art. 2</ChapterNumber>
-<FlicsAlpha>2020, ch. 12, art. 2</FlicsAlpha>
+<FlicsAlpha>C-10.10</FlicsAlpha>
 </Statute>
 <Statute statuteid="330119f">
 <Title>Prestations d’adaptation pour les travailleurs, Loi sur les</Title>
@@ -4724,7 +4724,7 @@
 <Statute statuteid="4894f">
 <Title>Prêts aux apprentis, Loi sur les</Title>
 <ChapterNumber>2014, ch. 20, art. 483</ChapterNumber>
-<FlicsAlpha>2014, ch. 20, art. 483</FlicsAlpha>
+<FlicsAlpha>A-11.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="227398f">
 <Title>Prêts aux entreprises de pêche, Loi sur les</Title>
@@ -4754,12 +4754,12 @@
 <Statute statuteid="387217f">
 <Title>Prévention des voyages de terroristes, Loi sur la</Title>
 <ChapterNumber>2015, ch. 36, art. 42</ChapterNumber>
-<FlicsAlpha>2015, ch. 36, art. 42</FlicsAlpha>
+<FlicsAlpha>P-19.45</FlicsAlpha>
 </Statute>
 <Statute statuteid="232711f">
 <Title>Prévention du suicide, Loi sur le cadre fédéral de</Title>
 <ChapterNumber>2012, ch. 30</ChapterNumber>
-<FlicsAlpha>2012, ch. 30</FlicsAlpha>
+<FlicsAlpha>F-7.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Prince Rupert, voir Manutention des grains à Prince Rupert, Loi sur la</Title>
@@ -4769,7 +4769,7 @@
 <Statute statuteid="48414f">
 <Title>Prises, Loi canadienne sur les</Title>
 <ChapterNumber>S.R.C. 1970, ch. P-24</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. P-24</FlicsAlpha>
+<FlicsAlpha>C-10.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="387510f">
 <Title>Prisons et les maisons de correction, Loi sur les</Title>
@@ -4799,7 +4799,7 @@
 <Statute statuteid="5881f">
 <Title>Procréation assistée, Loi sur la</Title>
 <ChapterNumber>2004, ch. 2</ChapterNumber>
-<FlicsAlpha>2004, ch. 2</FlicsAlpha>
+<FlicsAlpha>A-13.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Producteurs de grain des Prairies, Loi de 1956 sur le Financement provisoire des</Title>
@@ -4819,7 +4819,7 @@
 <Statute statuteid="408145f">
 <Title>Produits antiparasitaires, Loi sur les</Title>
 <ChapterNumber>2002, ch. 28</ChapterNumber>
-<FlicsAlpha>2002, ch. 28</FlicsAlpha>
+<FlicsAlpha>P-9.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="248093f">
 <Title>Produits dangereux, Loi sur les</Title>
@@ -4829,22 +4829,22 @@
 <Statute statuteid="453290f">
 <Title>Programme de protection des salariés, Loi sur le</Title>
 <ChapterNumber>2005, ch. 47, art. 1</ChapterNumber>
-<FlicsAlpha>2005, ch. 47, art. 1</FlicsAlpha>
+<FlicsAlpha>W-0.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="453733f">
 <Title>Programme de protection des témoins, Loi sur le</Title>
 <ChapterNumber>1996, ch. 15</ChapterNumber>
-<FlicsAlpha>1996, ch. 15</FlicsAlpha>
+<FlicsAlpha>W-11.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1555181f">
 <Title>Programme national d’alimentation scolaire, Loi sur le </Title>
 <ChapterNumber>2026, ch. 3, art. 599</ChapterNumber>
-<FlicsAlpha>2026, ch. 3, art. 599</FlicsAlpha>
+<FlicsAlpha>N-16.45</FlicsAlpha>
 </Statute>
 <Statute statuteid="8837f">
 <Title>Programmes de commercialisation agricole, Loi sur les</Title>
 <ChapterNumber>1997, ch. 20</ChapterNumber>
-<FlicsAlpha>1997, ch. 20</FlicsAlpha>
+<FlicsAlpha>A-3.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Prolongement du chemin de fer Intercolonial jusqu’à Montréal</Title>
@@ -4859,22 +4859,22 @@
 <Statute statuteid="457781f">
 <Title>Protection d’espèces animales ou végétales sauvages et la réglementation de leur commerce international et interprovincial, Loi sur la</Title>
 <ChapterNumber>1992, ch. 52</ChapterNumber>
-<FlicsAlpha>1992, ch. 52</FlicsAlpha>
+<FlicsAlpha>W-8.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="391094f">
 <Title>Protection de l’assurance hypothécaire résidentielle, Loi sur la</Title>
 <ChapterNumber>2011, ch. 15, art. 20</ChapterNumber>
-<FlicsAlpha>2011, ch. 15, art. 20</FlicsAlpha>
+<FlicsAlpha>P-25.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="61923f">
 <Title>Protection de l’environnement (1999), Loi canadienne sur la</Title>
 <ChapterNumber>1999, ch. 33</ChapterNumber>
-<FlicsAlpha>1999, ch. 33</FlicsAlpha>
+<FlicsAlpha>C-15.31</FlicsAlpha>
 </Statute>
 <Statute statuteid="3506f">
 <Title>Protection de l’environnement en Antarctique, Loi sur la</Title>
 <ChapterNumber>2003, ch. 20</ChapterNumber>
-<FlicsAlpha>2003, ch. 20</FlicsAlpha>
+<FlicsAlpha>A-11.44</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Protection de la navigation, Loi sur la</Title>
@@ -4899,17 +4899,17 @@
 <Statute statuteid="393354f">
 <Title>Protection des fonctionnaires divulgateurs d’actes répréhensibles, Loi sur la</Title>
 <ChapterNumber>2005, ch. 46</ChapterNumber>
-<FlicsAlpha>2005, ch. 46</FlicsAlpha>
+<FlicsAlpha>P-31.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="247774f">
 <Title>Protection des gares ferroviaires patrimoniales, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 52 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 52 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>H-3.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="383553f">
 <Title>Protection des obtentions végétales, Loi sur la</Title>
 <ChapterNumber>1990, ch. 20</ChapterNumber>
-<FlicsAlpha>1990, ch. 20</FlicsAlpha>
+<FlicsAlpha>P-14.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="85106f">
 <Title>Protection des pêches côtières, Loi sur la</Title>
@@ -4929,12 +4929,12 @@
 <Statute statuteid="247666f">
 <Title>Protection des phares patrimoniaux, Loi sur la</Title>
 <ChapterNumber>2008, ch. 16</ChapterNumber>
-<FlicsAlpha>2008, ch. 16</FlicsAlpha>
+<FlicsAlpha>H-3.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="407050f">
 <Title>Protection des renseignements personnels et les documents électroniques, Loi sur la</Title>
 <ChapterNumber>2000, ch. 5</ChapterNumber>
-<FlicsAlpha>2000, ch. 5</FlicsAlpha>
+<FlicsAlpha>P-8.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="387670f">
 <Title>Protection des renseignements personnels, Loi sur la</Title>
@@ -4944,17 +4944,17 @@
 <Statute statuteid="390891f">
 <Title>Protection des services aériens, Loi sur la</Title>
 <ChapterNumber>2012, ch. 2</ChapterNumber>
-<FlicsAlpha>2012, ch. 2</FlicsAlpha>
+<FlicsAlpha>P-25.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="384322f">
 <Title>Protection des végétaux, Loi sur la</Title>
 <ChapterNumber>1990, ch. 22</ChapterNumber>
-<FlicsAlpha>1990, ch. 22</FlicsAlpha>
+<FlicsAlpha>P-14.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="230402f">
 <Title>Protection du revenu agricole, Loi sur la</Title>
 <ChapterNumber>1991, ch. 22</ChapterNumber>
-<FlicsAlpha>1991, ch. 22</FlicsAlpha>
+<FlicsAlpha>F-3.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Provinces de l’Ouest, Billets du trésor et règlements relatifs aux ressources naturelles</Title>
@@ -4981,7 +4981,7 @@
 <Statute statuteid="409920f">
 <Title>Québec, Acte pour pourvoir à la nomination d’un gardien de port pour le Havre de</Title>
 <ChapterNumber>1871, ch. 33</ChapterNumber>
-<FlicsAlpha>1871, ch. 33</FlicsAlpha>
+<FlicsAlpha>Q-1.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Québec, Avances aux commissaires du havre de</Title>
@@ -4998,7 +4998,7 @@
 <Statute statuteid="206409f">
 <Title>Radiation de condamnations constituant des injustices historiques, Loi sur la</Title>
 <ChapterNumber>2018, ch. 11</ChapterNumber>
-<FlicsAlpha>2018, ch. 11</FlicsAlpha>
+<FlicsAlpha>E-21.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="413829f">
 <Title>Radiocommunication, Loi sur la</Title>
@@ -5008,32 +5008,32 @@
 <Statute statuteid="33188f">
 <Title>Radiodiffusion, Loi sur la</Title>
 <ChapterNumber>1991, ch. 11</ChapterNumber>
-<FlicsAlpha>1991, ch. 11</FlicsAlpha>
+<FlicsAlpha>B-9.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="391734f">
 <Title>Rapports relatifs aux pensions publiques, Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 13 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 13 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>P-31.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="354623f">
 <Title>Réacteur national de recherche universel situé à Chalk River, Loi permettant de reprendre et de continuer l’exploitation du</Title>
 <ChapterNumber>2007, ch. 31</ChapterNumber>
-<FlicsAlpha>2007, ch. 31</FlicsAlpha>
+<FlicsAlpha>N-15.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="270845f">
 <Title>Reconnaissance de l’internement de personnes d’origine ukrainienne, Loi portant</Title>
 <ChapterNumber>2005, ch. 52</ChapterNumber>
-<FlicsAlpha>2005, ch. 52</FlicsAlpha>
+<FlicsAlpha>I-20.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1483861f">
 <Title>Reconnaissance de la Nation haïda, Loi sur la</Title>
 <ChapterNumber>2024, ch. 29</ChapterNumber>
-<FlicsAlpha>2024, ch. 29</FlicsAlpha>
+<FlicsAlpha>H-0.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="388644f">
 <Title>Recyclage des produits de la criminalité et le financement des activités terroristes, Loi sur le</Title>
 <ChapterNumber>2000, ch. 17</ChapterNumber>
-<FlicsAlpha>2000, ch. 17</FlicsAlpha>
+<FlicsAlpha>P-24.501</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Recyclage des produits de la criminalité, Loi sur le</Title>
@@ -5043,22 +5043,22 @@
 <Statute statuteid="415838f">
 <Title>Réduction de la paperasse, Loi sur la</Title>
 <ChapterNumber>2015, ch. 12</ChapterNumber>
-<FlicsAlpha>2015, ch. 12</FlicsAlpha>
+<FlicsAlpha>R-4.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1155524f">
 <Title>Réduction de la pauvreté, Loi sur la</Title>
 <ChapterNumber>2019, ch. 29, art. 315</ChapterNumber>
-<FlicsAlpha>2019, ch. 29, art. 315</FlicsAlpha>
+<FlicsAlpha>P-16.81</FlicsAlpha>
 </Statute>
 <Statute statuteid="336677f">
 <Title>Réédiction de textes législatifs, Loi sur la</Title>
 <ChapterNumber>2002, ch. 20</ChapterNumber>
-<FlicsAlpha>2002, ch. 20</FlicsAlpha>
+<FlicsAlpha>L-7.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="451068f">
 <Title>Réexamen de l’admissibilité aux prestations d’assurance-chômage (pension), Loi sur le</Title>
 <ChapterNumber>1987, ch. 17</ChapterNumber>
-<FlicsAlpha>1987, ch. 17</FlicsAlpha>
+<FlicsAlpha>U-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Référendums voir Loi référendaire</Title>
@@ -5078,7 +5078,7 @@
 <Statute statuteid="1147892f">
 <Title>Régie canadienne de l’énergie, Loi sur la</Title>
 <ChapterNumber>2019, ch. 28, art. 10</ChapterNumber>
-<FlicsAlpha>2019, ch. 28, art. 10</FlicsAlpha>
+<FlicsAlpha>C-15.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="163374f">
 <Title>Régime de pensions du Canada</Title>
@@ -5088,22 +5088,22 @@
 <Statute statuteid="385401f">
 <Title>Régimes de pension agréés collectifs, Loi sur les</Title>
 <ChapterNumber>2012, ch. 16</ChapterNumber>
-<FlicsAlpha>2012, ch. 16</FlicsAlpha>
+<FlicsAlpha>P-15.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="424047f">
 <Title>Régimes de retraite particuliers, Loi sur les</Title>
 <ChapterNumber>1992, ch. 46, ann. I</ChapterNumber>
-<FlicsAlpha>1992, ch. 46, ann. I</FlicsAlpha>
+<FlicsAlpha>S-15.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="420307f">
 <Title>Règlement de la revendication territoriale des Dénés et Métis du Sahtu, Loi sur le</Title>
 <ChapterNumber>1994, ch. 27</ChapterNumber>
-<FlicsAlpha>1994, ch. 27</FlicsAlpha>
+<FlicsAlpha>S-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="241150f">
 <Title>Règlement de la revendication territoriale des Gwich’in, Loi sur le</Title>
 <ChapterNumber>1992, ch. 53</ChapterNumber>
-<FlicsAlpha>1992, ch. 53</FlicsAlpha>
+<FlicsAlpha>G-11.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Règlement de revendications au Manitoba voir Mise en oeuvre de mesures concernant le règlement de revendications au Manitoba, Loi sur la</Title>
@@ -5113,32 +5113,32 @@
 <Statute statuteid="434970f">
 <Title>Règlement des différends internationaux relatifs aux investissements, Loi sur le</Title>
 <ChapterNumber>2008, ch. 8</ChapterNumber>
-<FlicsAlpha>2008, ch. 8</FlicsAlpha>
+<FlicsAlpha>S-8.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="325796f">
 <Title>Règlement des revendications des autochtones de la Baie James et du Nord québécois, Loi sur le</Title>
 <ChapterNumber>1976-77, ch. 32</ChapterNumber>
-<FlicsAlpha>1976-77, ch. 32</FlicsAlpha>
+<FlicsAlpha>J-0.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="237909f">
 <Title>Règlement des revendications des bandes indiennes de Grassy Narrows et d’Islington, Loi sur le</Title>
 <ChapterNumber>1986, ch. 23</ChapterNumber>
-<FlicsAlpha>1986, ch. 23</FlicsAlpha>
+<FlicsAlpha>G-11.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="456805f">
 <Title>Règlement des revendications des Inuvialuit de la région ouest de l’Arctique, Loi sur le</Title>
 <ChapterNumber>1984, ch. 24</ChapterNumber>
-<FlicsAlpha>1984, ch. 24</FlicsAlpha>
+<FlicsAlpha>W-6.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="32832f">
 <Title>Règlement des revendications relatives aux terres retranchées des réserves des Indiens de la Colombie-Britannique, Loi sur le</Title>
 <ChapterNumber>1984, ch. 2</ChapterNumber>
-<FlicsAlpha>1984, ch. 2</FlicsAlpha>
+<FlicsAlpha>B-8.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="462809f">
 <Title>Règlement des revendications territoriales des premières nations du Yukon, Loi sur le</Title>
 <ChapterNumber>1994, ch. 34</ChapterNumber>
-<FlicsAlpha>1994, ch. 34</FlicsAlpha>
+<FlicsAlpha>Y-2.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Règlements et arrêtés en Conseil, Présentation au Parlement de certains</Title>
@@ -5158,7 +5158,7 @@
 <Statute statuteid="">
 <Title>Relations de travail au Parlement, Loi sur les</Title>
 <ChapterNumber>L.R. (1985), ch. 33 (2e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 33 (2e suppl.)</FlicsAlpha>
+<FlicsAlpha>P-1.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Relations de travail dans la fonction publique, Loi sur les voir Relations de travail dans le secteur public fédéral, Loi sur les</Title>
@@ -5168,22 +5168,22 @@
 <Statute statuteid="395346f">
 <Title>Relations de travail dans le secteur public fédéral, Loi sur les</Title>
 <ChapterNumber>2003, ch. 22, art. 2</ChapterNumber>
-<FlicsAlpha>2003, ch. 22, art. 2</FlicsAlpha>
+<FlicsAlpha>P-33.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="230730f">
 <Title>Remise de certaines dettes liées à l’aide publique au développement, Loi sur la</Title>
 <ChapterNumber>1987, ch. 27</ChapterNumber>
-<FlicsAlpha>1987, ch. 27</FlicsAlpha>
+<FlicsAlpha>F-30.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="230774f">
 <Title>Remise de dettes (Afrique subsaharienne), Loi sur la</Title>
 <ChapterNumber>1989, ch. 25</ChapterNumber>
-<FlicsAlpha>1989, ch. 25</FlicsAlpha>
+<FlicsAlpha>F-30.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="392096f">
 <Title>Rémunération du secteur public, Loi sur la</Title>
 <ChapterNumber>1991, ch. 30</ChapterNumber>
-<FlicsAlpha>1991, ch. 30</FlicsAlpha>
+<FlicsAlpha>P-31.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Renforcement de la protection de l’environnement pour un Canada en santé, Loi sur le</Title>
@@ -5198,7 +5198,7 @@
 <Statute statuteid="1548790f">
 <Title>Renforcer le système d’immigration et la frontière du Canada, Loi visant à</Title>
 <ChapterNumber>2026, ch. 4</ChapterNumber>
-<FlicsAlpha>2026, ch. 4</FlicsAlpha>
+<FlicsAlpha>S-22.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="456545f">
 <Title>Renseignements en matière de modification du temps, Loi sur les</Title>
@@ -5208,12 +5208,12 @@
 <Statute statuteid="241734f">
 <Title>Rentes sur l’État, Loi relative aux</Title>
 <ChapterNumber>S.R. 1970, ch. G-6</ChapterNumber>
-<FlicsAlpha>S.R. 1970, ch. G-6</FlicsAlpha>
+<FlicsAlpha>G-3.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="241848f">
 <Title>Rentes sur l’État, Loi sur l’augmentation des</Title>
 <ChapterNumber>1974-75-76, ch. 83</ChapterNumber>
-<FlicsAlpha>1974-75-76, ch. 83</FlicsAlpha>
+<FlicsAlpha>G-3.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Renvoi de criminels étrangers, Loi accélérant le voir Loi sur l’immigration et la protection des réfugiés</Title>
@@ -5228,22 +5228,22 @@
 <Statute statuteid="80453f">
 <Title>Réorganisation de la Corporation de développement du Canada, Loi sur la</Title>
 <ChapterNumber>1985, ch. 49</ChapterNumber>
-<FlicsAlpha>1985, ch. 49</FlicsAlpha>
+<FlicsAlpha>C-3.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="450161f">
 <Title>Réorganisation et aliénation de Téléglobe Canada, Loi sur la</Title>
 <ChapterNumber>1987, ch. 12</ChapterNumber>
-<FlicsAlpha>1987, ch. 12</FlicsAlpha>
+<FlicsAlpha>T-4.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="173165f">
 <Title>Réorganisation et l’aliénation de Eldorado Nucléaire Limitée, Loi sur la</Title>
 <ChapterNumber>1988, ch. 41</ChapterNumber>
-<FlicsAlpha>1988, ch. 41</FlicsAlpha>
+<FlicsAlpha>E-1.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="450329f">
 <Title>Réorganisation et l’aliénation de Télésat Canada, Loi sur la</Title>
 <ChapterNumber>1991, ch. 52</ChapterNumber>
-<FlicsAlpha>1991, ch. 52</FlicsAlpha>
+<FlicsAlpha>T-6.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Réorganisation judiciaire de l’Ontario (1989), Loi sur la</Title>
@@ -5288,7 +5288,7 @@
 <Statute statuteid="417262f">
 <Title>Représentation (1974), Loi sur la</Title>
 <ChapterNumber>1974-75-76, ch. 13</ChapterNumber>
-<FlicsAlpha>1974-75-76, ch. 13</FlicsAlpha>
+<FlicsAlpha>R-5.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Représentation des territoires du Nord-Ouest, Loi sur la</Title>
@@ -5303,7 +5303,7 @@
 <Statute statuteid="417304f">
 <Title>Représentation électorale, Loi de 1985 sur la</Title>
 <ChapterNumber>1986, ch. 8</ChapterNumber>
-<FlicsAlpha>1986, ch. 8</FlicsAlpha>
+<FlicsAlpha>R-5.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Représentation équitable, Loi sur la (voir Loi constitutionnelle de 1867 et Loi sur la révision des limites des circonscriptions électorales)</Title>
@@ -5313,42 +5313,42 @@
 <Statute statuteid="417463f">
 <Title>Reprise des services ferroviaires, Loi sur la</Title>
 <ChapterNumber>2012, ch. 8</ChapterNumber>
-<FlicsAlpha>2012, ch. 8</FlicsAlpha>
+<FlicsAlpha>R-7.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="246017f">
 <Title>Reprise des services gouvernementaux, Loi sur la</Title>
 <ChapterNumber>1989, ch. 24</ChapterNumber>
-<FlicsAlpha>1989, ch. 24</FlicsAlpha>
+<FlicsAlpha>G-7.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="172267f">
 <Title>Reprise économique (mesures incitatives), Loi sur la</Title>
 <ChapterNumber>2009, ch. 31</ChapterNumber>
-<FlicsAlpha>2009, ch. 31</FlicsAlpha>
+<FlicsAlpha>E-1.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="386182f">
 <Title>Reprise et le maintien des services postaux, Loi sur la</Title>
 <ChapterNumber>2018, ch. 25</ChapterNumber>
-<FlicsAlpha>2018, ch. 25</FlicsAlpha>
+<FlicsAlpha>P-16.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="1553626f">
 <Title>Réseau ferroviaire à grande vitesse, Loi sur le</Title>
 <ChapterNumber>2026, ch. 3, art. 191</ChapterNumber>
-<FlicsAlpha>2026, ch. 3, art. 191</FlicsAlpha>
+<FlicsAlpha>H-3.77</FlicsAlpha>
 </Statute>
 <Statute statuteid="402038f">
 <Title>Réseaux de cartes de paiements, Loi sur les</Title>
 <ChapterNumber>2010, ch. 12, art. 1834</ChapterNumber>
-<FlicsAlpha>2010, ch. 12, art. 1834</FlicsAlpha>
+<FlicsAlpha>P-4.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="77939f">
 <Title>Réserve de Caughnawaga</Title>
 <ChapterNumber>1934, ch. 29</ChapterNumber>
-<FlicsAlpha>1934, ch. 29</FlicsAlpha>
+<FlicsAlpha>C-27.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="169470f">
 <Title>Réserve de charbon Donkin, Loi sur les possibilités de la mise en valeur de la</Title>
 <ChapterNumber>2007, ch. 33</ChapterNumber>
-<FlicsAlpha>2007, ch. 33</FlicsAlpha>
+<FlicsAlpha>D-3.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Réserve des sauvages</Title>
@@ -5363,12 +5363,12 @@
 <Statute statuteid="324834f">
 <Title>Réserves indiennes de la Nouvelle-Écosse</Title>
 <ChapterNumber>1959, ch. 50</ChapterNumber>
-<FlicsAlpha>1959, ch. 50</FlicsAlpha>
+<FlicsAlpha>I-7.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="355757f">
 <Title>Réserves indiennes du Nouveau-Brunswick</Title>
 <ChapterNumber>1959, ch. 47</ChapterNumber>
-<FlicsAlpha>1959, ch. 47</FlicsAlpha>
+<FlicsAlpha>N-22.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Résidence du premier ministre (Nouveau titre voir Résidences officielles)</Title>
@@ -5403,22 +5403,17 @@
 <Statute statuteid="374844f">
 <Title>Responsabilité en matière d’aide au développement officielle, Loi sur la</Title>
 <ChapterNumber>2008, ch. 17 </ChapterNumber>
-<FlicsAlpha>2008, ch. 17 </FlicsAlpha>
+<FlicsAlpha>O-2.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="1294906f">
 <Title>Responsabilité en matière de carboneutralité, Loi canadienne sur la</Title>
 <ChapterNumber>2021, ch. 22 </ChapterNumber>
-<FlicsAlpha>2021, ch. 22 </FlicsAlpha>
-</Statute>
-<Statute statuteid="340886f">
-<Title>Responsabilité en matière maritime, Loi sur la</Title>
-<ChapterNumber>2001, ch. 6</ChapterNumber>
-<FlicsAlpha>2001, ch. 6</FlicsAlpha>
+<FlicsAlpha>C-19.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="359359f">
 <Title>Responsabilité et l’indemnisation en matière nucléaire, Loi sur la</Title>
 <ChapterNumber>2015, ch. 4, art. 120</ChapterNumber>
-<FlicsAlpha>2015, ch. 4, art. 120</FlicsAlpha>
+<FlicsAlpha>N-28.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="232166f">
 <Title>Responsabilité, Loi fédérale sur la</Title>
@@ -5433,7 +5428,7 @@
 <Statute statuteid="32875f">
 <Title>Ressources minérales des réserves indiennes de la Colombie-Britannique, Loi sur les</Title>
 <ChapterNumber>1943-44, ch. 19</ChapterNumber>
-<FlicsAlpha>1943-44, ch. 19</FlicsAlpha>
+<FlicsAlpha>B-8.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Ressources naturelles (voir Alterta ou Manitoba ou Saskatchewan Ressources naturelles)</Title>
@@ -5443,7 +5438,7 @@
 <Statute statuteid="168259f">
 <Title>Restrictions applicables aux promoteurs du crédit d’impôt pour personnes handicapées, Loi sur les</Title>
 <ChapterNumber>2014, ch. 7</ChapterNumber>
-<FlicsAlpha>2014, ch. 7</FlicsAlpha>
+<FlicsAlpha>D-2.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="6740f">
 <Title>Restructuration du secteur des pêches de l’Atlantique, Loi sur la</Title>
@@ -5463,7 +5458,7 @@
 <Statute statuteid="417337f">
 <Title>Rétablissement de la livraison du courrier aux Canadiens, Loi sur le</Title>
 <ChapterNumber>2011, ch. 17</ChapterNumber>
-<FlicsAlpha>2011, ch. 17</FlicsAlpha>
+<FlicsAlpha>R-7.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Réunification des familles, Loi sur la</Title>
@@ -5483,7 +5478,7 @@
 <Statute statuteid="438360f">
 <Title>Revendications territoriales et l’autonomie gouvernementale du peuple tlicho, Loi sur les</Title>
 <ChapterNumber>2005, ch. 1</ChapterNumber>
-<FlicsAlpha>2005, ch. 1</FlicsAlpha>
+<FlicsAlpha>T-11.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="208139f">
 <Title>Révision des limites des circonscriptions électorales, Loi sur la</Title>
@@ -5513,12 +5508,12 @@
 <Statute statuteid="340096f">
 <Title>Risques de guerre en matière d’assurance maritime, Loi sur les</Title>
 <ChapterNumber>S.R.C. 1970, ch. W-3</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. W-3</FlicsAlpha>
+<FlicsAlpha>M-0.56</FlicsAlpha>
 </Statute>
 <Statute statuteid="1132566f">
 <Title>Rivière Ottawa, Acte concernant certains travaux sur la</Title>
 <ChapterNumber>1870, ch. 24</ChapterNumber>
-<FlicsAlpha>1870, ch. 24</FlicsAlpha>
+<FlicsAlpha>O-9.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Rivière Pigeon (voir Ponts)</Title>
@@ -5555,27 +5550,27 @@
 <Statute statuteid="419241f">
 <Title>Salubrité des aliments au Canada, Loi sur la</Title>
 <ChapterNumber>2012, ch. 24</ChapterNumber>
-<FlicsAlpha>2012, ch. 24</FlicsAlpha>
+<FlicsAlpha>S-1.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="418616f">
 <Title>Sanction royale, Loi sur la</Title>
 <ChapterNumber>2002, ch. 15</ChapterNumber>
-<FlicsAlpha>2002, ch. 15</FlicsAlpha>
+<FlicsAlpha>R-8.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="9538f">
 <Title>Sanctions administratives pécuniaires en matière d’agriculture et d’agroalimentaire, Loi sur les</Title>
 <ChapterNumber>1995, ch. 40</ChapterNumber>
-<FlicsAlpha>1995, ch. 40</FlicsAlpha>
+<FlicsAlpha>A-8.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="246979f">
 <Title>Santé des animaux, Loi sur la</Title>
 <ChapterNumber>1990, ch. 21</ChapterNumber>
-<FlicsAlpha>1990, ch. 21</FlicsAlpha>
+<FlicsAlpha>H-3.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Santé des non-fumeurs, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 15 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 15 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>N-23.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="147805f">
 <Title>Santé, Loi canadienne sur la</Title>
@@ -5615,7 +5610,7 @@
 <Statute statuteid="344655f">
 <Title>Sécurité automobile, Loi sur la</Title>
 <ChapterNumber>1993, ch. 16</ChapterNumber>
-<FlicsAlpha>1993, ch. 16</FlicsAlpha>
+<FlicsAlpha>M-10.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="378269f">
 <Title>Sécurité de la vieillesse, Loi sur la</Title>
@@ -5630,7 +5625,7 @@
 <Statute statuteid="43221f">
 <Title>Sécurité des produits de consommation, Loi canadienne sur la</Title>
 <ChapterNumber>2010, ch. 21</ChapterNumber>
-<FlicsAlpha>2010, ch. 21</FlicsAlpha>
+<FlicsAlpha>C-1.68</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Sécurité des rues et des communautés, Loi sur la</Title>
@@ -5650,17 +5645,17 @@
 <Statute statuteid="414544f">
 <Title>Sécurité ferroviaire, Loi sur la</Title>
 <ChapterNumber>L.R. (1985), ch. 32 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 32 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>R-4.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1144979f">
 <Title>Sécurité nationale, Loi de 2017 sur les</Title>
 <ChapterNumber>2019, ch. 13</ChapterNumber>
-<FlicsAlpha>2019, ch. 13</FlicsAlpha>
+<FlicsAlpha>N-16.56</FlicsAlpha>
 </Statute>
 <Statute statuteid="391814f">
 <Title>Sécurité publique, Loi de 2002 sur la</Title>
 <ChapterNumber>2004, ch. 15</ChapterNumber>
-<FlicsAlpha>2004, ch. 15</FlicsAlpha>
+<FlicsAlpha>P-31.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="173423f">
 <Title>Semaine canadienne de l’environnement, Loi sur la</Title>
@@ -5670,12 +5665,12 @@
 <Statute statuteid="241213f">
 <Title>Semaine de l’égalité des sexes, Loi sur la</Title>
 <ChapterNumber>2018, ch. 14</ChapterNumber>
-<FlicsAlpha>2018, ch. 14</FlicsAlpha>
+<FlicsAlpha>G-2.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="1282715f">
 <Title>Semaine de la gentillesse, Loi instituant</Title>
 <ChapterNumber>2021, ch. 9</ChapterNumber>
-<FlicsAlpha>2021, ch. 9</FlicsAlpha>
+<FlicsAlpha>K-0.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="453716f">
 <Title>Semaine de la protection de la faune, Loi sur la</Title>
@@ -5685,17 +5680,17 @@
 <Statute statuteid="354597f">
 <Title>Semaine nationale de la fonction publique : pour un meillleur service aux Canadiens, Loi sur la</Title>
 <ChapterNumber>1992, ch. 15</ChapterNumber>
-<FlicsAlpha>1992, ch. 15</FlicsAlpha>
+<FlicsAlpha>N-14.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="351442f">
 <Title>Semaine nationale des dons d’organes, Loi sur la</Title>
 <ChapterNumber>1997, ch. 4</ChapterNumber>
-<FlicsAlpha>1997, ch. 4</FlicsAlpha>
+<FlicsAlpha>N-13.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="365042f">
 <Title>Semaine nationale du don de sang, Loi sur la</Title>
 <ChapterNumber>2008, ch. 4</ChapterNumber>
-<FlicsAlpha>2008, ch. 4</FlicsAlpha>
+<FlicsAlpha>N-3.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="435983f">
 <Title>Semences, Loi sur les</Title>
@@ -5715,12 +5710,12 @@
 <Statute statuteid="109355f">
 <Title>Service administratif des tribunaux judiciaires, Loi sur le</Title>
 <ChapterNumber>2002, ch. 8</ChapterNumber>
-<FlicsAlpha>2002, ch. 8</FlicsAlpha>
+<FlicsAlpha>C-45.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="76f">
 <Title>Service canadien d’appui aux tribunaux administratifs, Loi sur le</Title>
 <ChapterNumber>2014, ch. 20, art. 376</ChapterNumber>
-<FlicsAlpha>2014, ch. 20, art. 376</FlicsAlpha>
+<FlicsAlpha>A-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="74298f">
 <Title>Service canadien du renseignement de sécurité, Loi sur le</Title>
@@ -5740,12 +5735,12 @@
 <Statute statuteid="1553879f">
 <Title>Services bancaires axés sur les consommateurs, Loi sur les</Title>
 <ChapterNumber>2024, ch. 17, art. 198 </ChapterNumber>
-<FlicsAlpha>2024, ch. 17, art. 198 </FlicsAlpha>
+<FlicsAlpha>C-36.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="1553879f">
 <Title>Services bancaires axés sur les consommateurs, Loi sur les</Title>
 <ChapterNumber>2026, ch. 3, art. 224</ChapterNumber>
-<FlicsAlpha>2026, ch. 3, art. 224</FlicsAlpha>
+<FlicsAlpha>C-36.78</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Services ferroviaires, Loi de 2007 sur le maintien des voir Maintien des services ferroviaires, Loi de 2007</Title>
@@ -5755,17 +5750,17 @@
 <Statute statuteid="245819f">
 <Title>Services gouvernementaux, Loi de 1999 sur les</Title>
 <ChapterNumber>1999, ch. 13</ChapterNumber>
-<FlicsAlpha>1999, ch. 13</FlicsAlpha>
+<FlicsAlpha>G-7.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="435847f">
 <Title>Services partagés Canada, Loi sur les</Title>
 <ChapterNumber>2012, ch. 19, art. 711</ChapterNumber>
-<FlicsAlpha>2012, ch. 19, art. 711</FlicsAlpha>
+<FlicsAlpha>S-8.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="230056f">
 <Title>Services publicitaires fournis par des éditeurs étrangers, Loi sur les</Title>
 <ChapterNumber>1999, ch. 23</ChapterNumber>
-<FlicsAlpha>1999, ch. 23</FlicsAlpha>
+<FlicsAlpha>F-29.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Sévérité des peines d’emprisonnement pour les crimes les plus graves, Loi renforçant la voir Code criminel</Title>
@@ -5785,7 +5780,7 @@
 <Statute statuteid="72936f">
 <Title>Société canadienne de la Croix-Rouge, Loi sur la</Title>
 <ChapterNumber>1909, ch. 68</ChapterNumber>
-<FlicsAlpha>1909, ch. 68</FlicsAlpha>
+<FlicsAlpha>C-22.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="58606f">
 <Title>Société canadienne des postes, Loi sur la</Title>
@@ -5805,7 +5800,7 @@
 <Statute statuteid="76845f">
 <Title>Société de développement du Cap-Breton à aliéner ses biens et prévoyant la dissolution de celle-ci, Loi autorisant la</Title>
 <ChapterNumber>2000, ch. 23</ChapterNumber>
-<FlicsAlpha>2000, ch. 23</FlicsAlpha>
+<FlicsAlpha>C-25.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="76883f">
 <Title>Société de développement du Cap-Breton, Loi sur la</Title>
@@ -5815,22 +5810,22 @@
 <Statute statuteid="357233f">
 <Title>Société des transports du nord Limitée, Loi autorisant l’aliénation de la</Title>
 <ChapterNumber>1985, ch. 35</ChapterNumber>
-<FlicsAlpha>1985, ch. 35</FlicsAlpha>
+<FlicsAlpha>N-26.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Société du crédit agricole, Loi sur la</Title>
 <ChapterNumber>Société du crédit agricole, Loi sur la</ChapterNumber>
-<FlicsAlpha>1993, ch. 14</FlicsAlpha>
+<FlicsAlpha>F-2.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="59545f">
 <Title>Société Les Arsenaux canadiens Limitée, Loi autorisant l’aliénation de la</Title>
 <ChapterNumber>1986, ch. 20</ChapterNumber>
-<FlicsAlpha>1986, ch. 20</FlicsAlpha>
+<FlicsAlpha>C-11.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="251474f">
 <Title>Sociétés d’assurances, Loi sur les</Title>
 <ChapterNumber>1991, ch. 47</ChapterNumber>
-<FlicsAlpha>1991, ch. 47</FlicsAlpha>
+<FlicsAlpha>I-11.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="407979f">
 <Title>Sociétés de caisse de retraite, Loi sur les</Title>
@@ -5840,7 +5835,7 @@
 <Statute statuteid="442169f">
 <Title>Sociétés de fiducie et de prêt, Loi sur les</Title>
 <ChapterNumber>1991, ch. 45</ChapterNumber>
-<FlicsAlpha>1991, ch. 45</FlicsAlpha>
+<FlicsAlpha>T-19.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="105383f">
 <Title>Sociétés par actions, Loi canadienne sur les</Title>
@@ -5850,22 +5845,22 @@
 <Statute statuteid="231477f">
 <Title>Soins palliatifs au Canada, Loi relative au cadre sur les</Title>
 <ChapterNumber>2017, ch. 28</ChapterNumber>
-<FlicsAlpha>2017, ch. 28</FlicsAlpha>
+<FlicsAlpha>F-31.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="423760f">
 <Title>Songhees, Réserve indienne</Title>
 <ChapterNumber>1911, ch. 24</ChapterNumber>
-<FlicsAlpha>1911, ch. 24</FlicsAlpha>
+<FlicsAlpha>S-13.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="432577f">
 <Title>Soutien aux aînés vulnérables et le renforcement de l’économie canadienne, Loi visant le</Title>
 <ChapterNumber>2011, ch. 15</ChapterNumber>
-<FlicsAlpha>2011, ch. 15</FlicsAlpha>
+<FlicsAlpha>S-25.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="213263f">
 <Title>Soutien de l’emploi, Loi de</Title>
 <ChapterNumber>1970-71-72, ch. 56</ChapterNumber>
-<FlicsAlpha>1970-71-72, ch. 56</FlicsAlpha>
+<FlicsAlpha>E-5.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Soutien de la croissance de l’économie et de l’emploi au Canada, Loi sur le</Title>
@@ -5880,22 +5875,22 @@
 <Statute statuteid="426979f">
 <Title>Sport Sélect et Loto Canada, Loi liquidant</Title>
 <ChapterNumber>1985, ch. 22</ChapterNumber>
-<FlicsAlpha>1985, ch. 22</FlicsAlpha>
+<FlicsAlpha>S-15.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="355157f">
 <Title>Sports nationaux du Canada, Loi sur les</Title>
 <ChapterNumber>1994, ch. 16</ChapterNumber>
-<FlicsAlpha>1994, ch. 16</FlicsAlpha>
+<FlicsAlpha>N-16.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="430779f">
 <Title>St. Peter, Réserve de</Title>
 <ChapterNumber>1916, ch. 24</ChapterNumber>
-<FlicsAlpha>1916, ch. 24</FlicsAlpha>
+<FlicsAlpha>S-2.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="68248f">
 <Title>Station canadienne de recherche dans l’Extrême-Arctique, Loi sur la</Title>
 <ChapterNumber>2014, ch. 39, art. 145</ChapterNumber>
-<FlicsAlpha>2014, ch. 39, art. 145</FlicsAlpha>
+<FlicsAlpha>C-17.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="196817f">
 <Title>Stations agronomiques, Loi sur les</Title>
@@ -5910,7 +5905,7 @@
 <Statute statuteid="429851f">
 <Title>Statut de l’artiste, Loi sur le</Title>
 <ChapterNumber>1992, ch. 33</ChapterNumber>
-<FlicsAlpha>1992, ch. 33</FlicsAlpha>
+<FlicsAlpha>S-19.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Statuts révisés du Canada, 1886, Loi concernant les</Title>
@@ -5940,37 +5935,37 @@
 <Statute statuteid="1449043f">
 <Title>Stratégie nationale relative au racisme environnemental et à la justice environnementale, Loi sur la</Title>
 <ChapterNumber>2024, ch. 11 </ChapterNumber>
-<FlicsAlpha>2024, ch. 11 </FlicsAlpha>
+<FlicsAlpha>N-16.85</FlicsAlpha>
 </Statute>
 <Statute statuteid="355238f">
 <Title>Stratégie nationale sur l’élimination sûre et écologique des lampes contenant du mercure, Loi relative à la</Title>
 <ChapterNumber>2017, ch. 16</ChapterNumber>
-<FlicsAlpha>2017, ch. 16</FlicsAlpha>
+<FlicsAlpha>N-16.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="355176f">
 <Title>Stratégie nationale sur la maladie d’Alzheimer et d’autres démences, Loi relative à une</Title>
 <ChapterNumber>2017, ch. 19</ChapterNumber>
-<FlicsAlpha>2017, ch. 19</FlicsAlpha>
+<FlicsAlpha>N-16.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="1155347f">
 <Title>Stratégie nationale sur le logement, Loi sur la</Title>
 <ChapterNumber>2019, ch. 29, art. 313</ChapterNumber>
-<FlicsAlpha>2019, ch. 29, art. 313</FlicsAlpha>
+<FlicsAlpha>N-11.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="1483507f">
 <Title>Stratégie nationale sur les soins oculaires, Loi sur la</Title>
 <ChapterNumber>2024, ch. 28</ChapterNumber>
-<FlicsAlpha>2024, ch. 28</FlicsAlpha>
+<FlicsAlpha>N-16.77</FlicsAlpha>
 </Statute>
 <Statute statuteid="430806f">
 <Title>St-Régis, Loi des îles</Title>
 <ChapterNumber>1926-27, ch. 37</ChapterNumber>
-<FlicsAlpha>1926-27, ch. 37</FlicsAlpha>
+<FlicsAlpha>S-2.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="416432f">
 <Title>Subventions au développement régional, Loi sur les</Title>
 <ChapterNumber>S.R.C. 1970, ch. R-3</ChapterNumber>
-<FlicsAlpha>S.R.C. 1970, ch. R-3</FlicsAlpha>
+<FlicsAlpha>R-4.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="169578f">
 <Title>Subventions aux bassins de radoub, Loi sur les</Title>
@@ -5985,7 +5980,7 @@
 <Statute statuteid="">
 <Title>Subventions aux municipalités, Loi sur les</Title>
 <ChapterNumber>Subventions aux municipalités, Loi sur les</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. M-13</FlicsAlpha>
+<FlicsAlpha>M-13</FlicsAlpha>
 </Statute>
 <Statute statuteid="391456f">
 <Title>Subventions aux provinces, Loi sur les</Title>
@@ -6010,7 +6005,7 @@
 <Statute statuteid="431929f">
 <Title>Succession au trône, Loi de 2013 sur la</Title>
 <ChapterNumber>2013, ch. 6</ChapterNumber>
-<FlicsAlpha>2013, ch. 6</FlicsAlpha>
+<FlicsAlpha>S-23.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Successions — (voir Impôt sur les biens transmis par décès E-9, Biens en déshérence E-7)</Title>
@@ -6025,17 +6020,17 @@
 <Statute statuteid="434169f">
 <Title>Sûreté des déplacements aériens, Loi sur la</Title>
 <ChapterNumber>2015, ch. 20, art. 11</ChapterNumber>
-<FlicsAlpha>2015, ch. 20, art. 11</FlicsAlpha>
+<FlicsAlpha>S-6.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="343979f">
 <Title>Sûreté du transport maritime, Loi sur la</Title>
 <ChapterNumber>1994, ch. 40</ChapterNumber>
-<FlicsAlpha>1994, ch. 40</FlicsAlpha>
+<FlicsAlpha>M-0.8</FlicsAlpha>
 </Statute>
 <Statute statuteid="359878f">
 <Title>Sûreté et la réglementation nucléaires, Loi sur la</Title>
 <ChapterNumber>1997, ch. 9</ChapterNumber>
-<FlicsAlpha>1997, ch. 9</FlicsAlpha>
+<FlicsAlpha>N-28.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Surplus, voir Biens de surplus de la Couronne...</Title>
@@ -6055,7 +6050,7 @@
 <Statute statuteid="208113f">
 <Title>Suspension de la révision des limites des circonscriptions électorales, Loi de 1994 sur la</Title>
 <ChapterNumber>1994, ch. 19</ChapterNumber>
-<FlicsAlpha>1994, ch. 19</FlicsAlpha>
+<FlicsAlpha>E-3.1</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Sydney-Nord, Port de</Title>
@@ -6075,7 +6070,7 @@
 <Statute statuteid="102916f">
 <Title>Système correctionnel et la mise en liberté sous condition, Loi sur le</Title>
 <ChapterNumber>1992, ch. 20</ChapterNumber>
-<FlicsAlpha>1992, ch. 20</FlicsAlpha>
+<FlicsAlpha>C-44.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Système d’immigration du Canada, Loi visant à protéger le voir Loi sur l’immigration et la protection des réfugiés</Title>
@@ -6085,12 +6080,12 @@
 <Statute statuteid="458969f">
 <Title>Système de justice pénale pour les adolescents, Loi sur le</Title>
 <ChapterNumber>2002, ch. 1</ChapterNumber>
-<FlicsAlpha>2002, ch. 1</FlicsAlpha>
+<FlicsAlpha>Y-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="416845f">
 <Title>Systèmes de télédétection spatiale, Loi sur les</Title>
 <ChapterNumber>2005, ch. 45</ChapterNumber>
-<FlicsAlpha>2005, ch. 45</FlicsAlpha>
+<FlicsAlpha>R-5.4</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="T">
@@ -6112,17 +6107,17 @@
 <Statute statuteid="139166f">
 <Title>Tarif des douanes</Title>
 <ChapterNumber>1997, ch. 36</ChapterNumber>
-<FlicsAlpha>1997, ch. 36</FlicsAlpha>
+<FlicsAlpha>C-54.011</FlicsAlpha>
 </Statute>
 <Statute statuteid="386042f">
 <Title>Tarif postal, Loi concernant certaines dispositions du</Title>
 <ChapterNumber>1979, ch. 1</ChapterNumber>
-<FlicsAlpha>1979, ch. 1</FlicsAlpha>
+<FlicsAlpha>P-15.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="237977f">
 <Title>Tarification de la pollution causée par les gaz à effet de serre, Loi sur la</Title>
 <ChapterNumber>2018, ch. 12, art. 186</ChapterNumber>
-<FlicsAlpha>2018, ch. 12, art. 186</FlicsAlpha>
+<FlicsAlpha>G-11.55</FlicsAlpha>
 </Statute>
 <Statute statuteid="180900f">
 <Title>Taxe d’accise, Loi sur la</Title>
@@ -6137,7 +6132,7 @@
 <Statute statuteid="1352087f">
 <Title>Taxe sur certains biens de luxe, Loi sur la</Title>
 <ChapterNumber>2022, ch. 10, art. 135</ChapterNumber>
-<FlicsAlpha>2022, ch. 10, art. 135</FlicsAlpha>
+<FlicsAlpha>S-8.35</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Taxe sur le tabac, Loi de 2001 modifiant la</Title>
@@ -6147,17 +6142,17 @@
 <Statute statuteid="1339867f">
 <Title>Taxe sur les logements sous-utilisés, Loi sur</Title>
 <ChapterNumber>2022, ch. 5, art. 10</ChapterNumber>
-<FlicsAlpha>2022, ch. 5, art. 10</FlicsAlpha>
+<FlicsAlpha>U-0.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="220665f">
 <Title>Taxe sur les produits et services des premières nations, Loi sur la</Title>
 <ChapterNumber>2003, ch. 15, art. 67</ChapterNumber>
-<FlicsAlpha>2003, ch. 15, art. 67</FlicsAlpha>
+<FlicsAlpha>F-11.7</FlicsAlpha>
 </Statute>
 <Statute statuteid="1457331f">
 <Title>Taxe sur les services numériques, Loi sur la</Title>
 <ChapterNumber>2024, ch. 15, art. 96</ChapterNumber>
-<FlicsAlpha>2024, ch. 15, art. 96</FlicsAlpha>
+<FlicsAlpha>D-1.65</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Taxes de vente et d’accise, Loi de 1999 modifiant les</Title>
@@ -6172,7 +6167,7 @@
 <Statute statuteid="448912f">
 <Title>Télécommunications, Loi sur les</Title>
 <ChapterNumber>1993, ch. 38</ChapterNumber>
-<FlicsAlpha>1993, ch. 38</FlicsAlpha>
+<FlicsAlpha>T-3.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="67764f">
 <Title>Téléfilm Canada, Loi sur</Title>
@@ -6202,7 +6197,7 @@
 <Statute statuteid="245561f">
 <Title>Terrain de l’Hôtel du gouvernement, Toronto</Title>
 <ChapterNumber>1912, ch. 25</ChapterNumber>
-<FlicsAlpha>1912, ch. 25</FlicsAlpha>
+<FlicsAlpha>G-5.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Terre des écoles (voir aussi Transfert des ressources naturelles)</Title>
@@ -6237,7 +6232,7 @@
 <Statute statuteid="451795f">
 <Title>Terres destinées aux anciens combattants, Loi sur les</Title>
 <ChapterNumber>S.R.C., 1970, ch. V-4</ChapterNumber>
-<FlicsAlpha>V-4</FlicsAlpha>
+<FlicsAlpha>V-1.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="450459f">
 <Title>Terres territoriales, Loi sur les</Title>
@@ -6252,7 +6247,7 @@
 <Statute statuteid="358027f">
 <Title>Territoires du Nord-Ouest, Loi sur les</Title>
 <ChapterNumber>2014, ch. 2, art. 2</ChapterNumber>
-<FlicsAlpha>2014, ch. 2, art. 2</FlicsAlpha>
+<FlicsAlpha>N-27.05</FlicsAlpha>
 </Statute>
 <Statute statuteid="431655f">
 <Title>Textes réglementaires, Loi sur les</Title>
@@ -6292,7 +6287,7 @@
 <Statute statuteid="263619f">
 <Title>Topographies de circuits intégrés, Loi sur les</Title>
 <ChapterNumber>1990, ch. 37</ChapterNumber>
-<FlicsAlpha>1990, ch. 37</FlicsAlpha>
+<FlicsAlpha>I-14.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Toronto Terminals Railway Company, La</Title>
@@ -6342,7 +6337,7 @@
 <Statute statuteid="1400935f">
 <Title>Traité concernant l’autonomie gouvernementale et la reconnaissance de la Nation Dakota de Whitecap / Wapaha Ska Dakota Oyate, Loi sur le</Title>
 <ChapterNumber>2023, ch. 22</ChapterNumber>
-<FlicsAlpha>2023, ch. 22</FlicsAlpha>
+<FlicsAlpha>S-8.36</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Traité concernant la vallée de la rivière Skagit, voir Skagit ...</Title>
@@ -6352,7 +6347,7 @@
 <Statute statuteid="88568f">
 <Title>Traité d’interdiction complète des essais nucléaires, Loi de mise en oeuvre du</Title>
 <ChapterNumber>1998, ch. 32</ChapterNumber>
-<FlicsAlpha>1998, ch. 32</FlicsAlpha>
+<FlicsAlpha>C-36.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Traitements minimums fixés par statut, Loi sur les</Title>
@@ -6382,7 +6377,7 @@
 <Statute statuteid="270448f">
 <Title>Transfèrement international des délinquants, Loi sur le</Title>
 <ChapterNumber>2004, ch. 21</ChapterNumber>
-<FlicsAlpha>2004, ch. 21</FlicsAlpha>
+<FlicsAlpha>I-20.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Transfert de certains terrains aux provinces d’Ontario et de Québec</Title>
@@ -6397,17 +6392,17 @@
 <Statute statuteid="355429f">
 <Title>Transfert des ressources naturelles (Terre des écoles), Loi modificatrice de 1961 sur le, (Alberta, Manitoba et Saskatchewan) (voir aussi Terre des écoles)</Title>
 <ChapterNumber>1960-61, ch. 62</ChapterNumber>
-<FlicsAlpha>1960-61, ch. 62</FlicsAlpha>
+<FlicsAlpha>N-20.9</FlicsAlpha>
 </Statute>
 <Statute statuteid="1457076f">
 <Title>Transparence et la responsabilité en matière d’influence étrangère, Loi sur la</Title>
 <ChapterNumber>2024, ch. 16, art. 113</ChapterNumber>
-<FlicsAlpha>2024, ch. 16, art. 113</FlicsAlpha>
+<FlicsAlpha>F-29.2</FlicsAlpha>
 </Statute>
 <Statute statuteid="219019f">
 <Title>Transparence financière des Premières Nations, Loi sur la</Title>
 <ChapterNumber>2013, ch. 7</ChapterNumber>
-<FlicsAlpha>2013, ch. 7</FlicsAlpha>
+<FlicsAlpha>F-11.66</FlicsAlpha>
 </Statute>
 <Statute statuteid="77015f">
 <Title>Transport aérien, Loi sur le</Title>
@@ -6417,7 +6412,7 @@
 <Statute statuteid="441552f">
 <Title>Transport des marchandises dangereuses, Loi de 1992 sur le</Title>
 <ChapterNumber>1992, ch. 34</ChapterNumber>
-<FlicsAlpha>1992, ch. 34</FlicsAlpha>
+<FlicsAlpha>T-19.01</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Transport postal, paiements supplémentaires applicables à des contrats de</Title>
@@ -6427,7 +6422,7 @@
 <Statute statuteid="52919f">
 <Title>Transports au Canada, Loi sur les</Title>
 <ChapterNumber>1996, ch. 10</ChapterNumber>
-<FlicsAlpha>1996, ch. 10</FlicsAlpha>
+<FlicsAlpha>C-10.4</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Transports nationaux, Loi sur les</Title>
@@ -6452,12 +6447,12 @@
 <Statute statuteid="69917f">
 <Title>Tribunal canadien du commerce extérieur, Loi sur le</Title>
 <ChapterNumber>L.R. (1985), ch. 47 (4e suppl.)</ChapterNumber>
-<FlicsAlpha>L.R. (1985), ch. 47 (4e suppl.)</FlicsAlpha>
+<FlicsAlpha>C-18.3</FlicsAlpha>
 </Statute>
 <Statute statuteid="441220f">
 <Title>Tribunal d’appel des transports du Canada, Loi sur le</Title>
 <ChapterNumber>2001, ch. 29</ChapterNumber>
-<FlicsAlpha>2001, ch. 29</FlicsAlpha>
+<FlicsAlpha>T-18.5</FlicsAlpha>
 </Statute>
 <Statute statuteid="88186f">
 <Title>Tribunal de la concurrence, Loi sur le</Title>
@@ -6467,12 +6462,12 @@
 <Statute statuteid="452505f">
 <Title>Tribunal des anciens combattants (révision et appel), Loi sur le</Title>
 <ChapterNumber>1995, ch. 18</ChapterNumber>
-<FlicsAlpha>1995, ch. 18</FlicsAlpha>
+<FlicsAlpha>V-1.6</FlicsAlpha>
 </Statute>
 <Statute statuteid="426350f">
 <Title>Tribunal des revendications particulières, Loi sur le</Title>
 <ChapterNumber>2008, ch. 22</ChapterNumber>
-<FlicsAlpha>2008, ch. 22</FlicsAlpha>
+<FlicsAlpha>S-15.36</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="U">
@@ -6484,7 +6479,7 @@
 <Statute statuteid="">
 <Title>Usage du français au sein des entreprises privées de compétence fédérale, Loi sur l’</Title>
 <ChapterNumber>2023, ch. 15, art. 54 </ChapterNumber>
-<FlicsAlpha>2023, ch. 15, art. 54 </FlicsAlpha>
+<FlicsAlpha>U-3.5</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="V">
@@ -6538,7 +6533,7 @@
 <Statute statuteid="456867f">
 <Title>Western Canada Telephone Company, Loi abrogeant la Loi constituant en corporation The</Title>
 <ChapterNumber>2000, ch. 29</ChapterNumber>
-<FlicsAlpha>2000, ch. 29</FlicsAlpha>
+<FlicsAlpha>W-6.75</FlicsAlpha>
 </Statute>
 <Statute statuteid="">
 <Title>Western Dry Dock and Shipbuilding Co. (Subvention)</Title>
@@ -6565,7 +6560,7 @@
 <Statute statuteid="461214f">
 <Title>Yukon, Loi sur le</Title>
 <ChapterNumber>2002, ch. 7</ChapterNumber>
-<FlicsAlpha>2002, ch. 7</FlicsAlpha>
+<FlicsAlpha>Y-2.01</FlicsAlpha>
 </Statute>
 </Letter>
 <Letter value="Z">
@@ -6577,7 +6572,7 @@
 <Statute statuteid="">
 <Title>Zone du chemin de fer et bloc de la rivière de La Paix, Loi de la</Title>
 <ChapterNumber>1930, ch. 37 </ChapterNumber>
-<FlicsAlpha>1930, ch. 37 </FlicsAlpha>
+<FlicsAlpha>T-10.48</FlicsAlpha>
 </Statute>
 <Statute statuteid="423965f">
 <Title>Zones spéciales, Loi sur les</Title>
